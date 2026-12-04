@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:00:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:49:22 +0000</lastBuildDate>
     <item>
       <title>【参加募集】小中高をつなぐ情報教育 これからの学びと授業はどう変わる？ | 朝日新聞社 先生コネクト</title>
       <link>https://www.asahi.com/sensei-connect/articles/16978495</link>
@@ -50,13 +50,6 @@
       <description>南米3カ国を歴訪中のローマ教皇レオ14世は12日、ペルーの首都リマで市民らを前に演説した。通算20年以上にわたってペルーで活動し、ペルー国籍も持つ教皇の「帰郷」に街が沸いている。 「まるで自分の家に…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVCF11SYVCFSFVU2N4M.html</guid>
       <pubDate>Fri, 13 Nov 2026 04:17:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>カミングアウトは「告白」でなく「訂正」 「あ、そうですか」でいい：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVCK7RLDVCKULLI001M.html</link>
-      <description>■Re:Ron特集「時代のことば」 カミングアウト 自身のセクシュアリティーを公にしたり、誰かに伝えたりする「カミングアウト」。最近、スポーツ選手が公表したことで話題になりました。「隠さずに生きていけ…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCK7RLDVCKULLI001M.html</guid>
-      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
     </item>
     <item>
       <title>終わりなきアフリカの「ドローン戦争」 スーダン難民、危機の現場：朝日新聞</title>
@@ -136,6 +129,13 @@
       <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>「知ったつもり」の米国 自由？豊か？日大芸術学部生が映画祭で問う：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVCV1ST8VCVULLI002M.html</link>
+      <description>2026年で16回目を迎える日本大学芸術学部映画学科の学生による「日芸映画祭」が12月5日から、東京・渋谷で開催される。今回のテーマは「アメリカとは何だったのか」。映画批評を学ぶ14人の学生の「アメ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCV1ST8VCVULLI002M.html</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>45歳看護師、今度はケニア 14年ぶり協力隊「意気込みすぎない」：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVCZ2PWWVCZPUUB00DM.html</link>
       <description>45歳の看護師が、14年ぶりに海外での新たなチャレンジに飛び立つ。鳥取県米子市の金山泰葉さんが向かうのはアフリカ東部のケニア。国際協力機構（JICA）の海外協力隊員として2年間、子どもたちの生活改善…</description>
@@ -150,17 +150,17 @@
       <pubDate>Wed, 02 Dec 2026 12:44:20 +0000</pubDate>
     </item>
     <item>
-      <title>完成間近で建築確認取り消し→「塩漬け」マンション、低く建て替えへ：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD22QTNVD2OXIE020M.html</link>
-      <description>完成間近で建築確認が取り消され、人が住めずに10年以上「塩漬け」だった東京都文京区小石川2丁目の分譲マンション（地上8階・地下2階、総戸数107戸）について、建築主のNIPPO（東京都中央区）が規模…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD22QTNVD2OXIE020M.html</guid>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>子どものはしか、治ったはずが 数年間ウイルス潜伏、歩行や会話困難に：朝日新聞</title>
       <link>https://www.asahi.com/articles/DA3S16600404.html</link>
       <description>今年に入り、麻疹（はしか）の患者が増えている。発熱やせきなどの風邪症状がみられる感染症だが、ごくまれに数年～十数年後に認知機能の低下や運動障害を生じる難病「亜急性硬化性全脳炎（ＳＳＰＥ）」を発病する…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/DA3S16600404.html</guid>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>完成間近で建築確認取り消し→「塩漬け」マンション、低く建て替えへ：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD22QTNVD2OXIE020M.html</link>
+      <description>完成間近で建築確認が取り消され、人が住めずに10年以上「塩漬け」だった東京都文京区小石川2丁目の分譲マンション（地上8階・地下2階、総戸数107戸）について、建築主のNIPPO（東京都中央区）が規模…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD22QTNVD2OXIE020M.html</guid>
       <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
     </item>
     <item>
@@ -234,18 +234,18 @@
       <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>エヌビディアのフアン氏「中国に密輸あった」 公聴会で迂回輸出証言：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD36WRKVD3UHBI005M.html</link>
-      <description>米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）は3日、米上院銀行委員会の公聴会で、「残念ながら、当社の半導体を搭載したコンピューターが密輸されていると考えている」と述べた。米国…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD36WRKVD3UHBI005M.html</guid>
-      <pubDate>Thu, 03 Dec 2026 21:07:43 +0000</pubDate>
-    </item>
-    <item>
       <title>高橋塁選手からゲイ公表前に相談 レズビアンの元選手が渡したバトン：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVCT3TF9VCTUTQP02BM.html</link>
       <description>9月末、元バレーボール選手で、自身がレズビアン（女性の同性愛者）であることを公にしている滝沢ななえさん（39）は、バレー男子の高橋塁選手（26）=サントリーサンバーズ大阪=に祝福のメッセージを送った…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVCT3TF9VCTUTQP02BM.html</guid>
       <pubDate>Thu, 03 Dec 2026 22:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>インド逃亡のバングラ前首相「帰国宣言」で緊張高まる 衝突で死者も：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD33RP9VD3UHBI037M.html</link>
+      <description>2024年の政変で失脚後、隣国のインドに逃れたバングラデシュのハシナ前首相を巡り、政治的な緊張が両国で高まっている。帰国を求める支持者らと政権支持者との衝突も発生し、死者が出る事態になっている。 ロ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD33RP9VD3UHBI037M.html</guid>
+      <pubDate>Thu, 03 Dec 2026 23:30:00 +0000</pubDate>
     </item>
     <item>
       <title>ロシア人記者、ワシントン近郊で逮捕 ロシア外務省、即時解放を要求：朝日新聞</title>
@@ -255,11 +255,11 @@
       <pubDate>Thu, 03 Dec 2026 23:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>インド逃亡のバングラ前首相「帰国宣言」で緊張高まる 衝突で死者も：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD33RP9VD3UHBI037M.html</link>
-      <description>2024年の政変で失脚後、隣国のインドに逃れたバングラデシュのハシナ前首相を巡り、政治的な緊張が両国で高まっている。帰国を求める支持者らと政権支持者との衝突も発生し、死者が出る事態になっている。 ロ…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD33RP9VD3UHBI037M.html</guid>
-      <pubDate>Thu, 03 Dec 2026 23:30:00 +0000</pubDate>
+      <title>宇宙兵器の開発競う米中ロ 米識者が心配する「宇宙ゴミの雲」：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD22J68VD2UHBI006M.html</link>
+      <description>複数のドイツメディアは11月、ロシアが年内に核兵器を搭載した人工衛星を打ち上げる可能性があると報じました。一方、トロイ・メインク米空軍長官は9月、米国が宇宙空間に兵器を配備している事実を初めて認めま…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD22J68VD2UHBI006M.html</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
       <title>ICCと非締約国で続く対立 日本「建設的な対話」に役割果たせるか：朝日新聞</title>
@@ -276,20 +276,6 @@
       <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>宇宙兵器の開発競う米中ロ 米識者が心配する「宇宙ゴミの雲」：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD22J68VD2UHBI006M.html</link>
-      <description>複数のドイツメディアは11月、ロシアが年内に核兵器を搭載した人工衛星を打ち上げる可能性があると報じました。一方、トロイ・メインク米空軍長官は9月、米国が宇宙空間に兵器を配備している事実を初めて認めま…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD22J68VD2UHBI006M.html</guid>
-      <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>分断が進む世界「今こそ建築が重要」 米建築家リベスキンド氏語る：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD234V6VD2UCVL04LM.html</link>
-      <description>ホロコースト、あるいはテロ。悲劇を悼む場に形を与えてきたポーランド出身の米国の建築家ダニエル・リベスキンドさん（80）が世界文化賞受賞のために来日し、会見や講演で雄弁に語った。「建築は世界を理解し、…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD234V6VD2UCVL04LM.html</guid>
-      <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>「戦争させないことこそ医療」 内戦下のスーダン、日本人医師の挑戦：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD12CLTVD1TIPE027M.html</link>
       <description>■川原尚行 医師、認定NPO法人「ロシナンテス」理事長 川原尚行（61）は2024年12月、スーダン東部の空港に降り立った。国軍と準軍事組織の戦闘が激化し、自衛隊機で退避して以来1年8カ月ぶりの入国だ…</description>
@@ -297,17 +283,17 @@
       <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>COPが失敗を繰り返さないために 前コロンビア環境相ら寄稿：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD33SYBVD3UTFL01ZM.html</link>
-      <description>トルコ・アンタルヤで開かれた国連気候変動会議（COP31）は、合意文書を採択できずに閉幕した。「史上最悪」とも評された気候変動交渉は今後どうなるのか。長年参加する環境活動家、科学者、政治家が連名で寄…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD33SYBVD3UTFL01ZM.html</guid>
-      <pubDate>Fri, 04 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>紛争が終わり、医療がやってきた 日本の支援の背景にある「国益」：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVCZ3J67VCZUHMC00SM.html</link>
       <description>■【GLOBE特集】「みんなに医療」のキセキ（2）=全6回 国が平和で、行政への信頼がなければ、医療サービスは行き渡らない。それは外国のことだけでなく、日本の安全保障にも影響している。 フィリピン南部…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVCZ3J67VCZUHMC00SM.html</guid>
+      <pubDate>Fri, 04 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>COPが失敗を繰り返さないために 前コロンビア環境相ら寄稿：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD33SYBVD3UTFL01ZM.html</link>
+      <description>トルコ・アンタルヤで開かれた国連気候変動会議（COP31）は、合意文書を採択できずに閉幕した。「史上最悪」とも評された気候変動交渉は今後どうなるのか。長年参加する環境活動家、科学者、政治家が連名で寄…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD33SYBVD3UTFL01ZM.html</guid>
       <pubDate>Fri, 04 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
@@ -381,25 +367,18 @@
       <pubDate>Fri, 04 Dec 2026 08:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>福岡航太朗本因坊が王座奪取、二冠に 一力遼王座は天元の一冠に後退：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD43CQ5VD4UCVL03LM.html</link>
-      <description>囲碁の第74期王座戦（日本経済新聞社主催）の五番勝負第4局が4日、神戸市で打たれ、挑戦者の福岡航太朗本因坊（20）が一力遼王座（29）に182手までで白番中押し勝ちし、シリーズ3勝1敗で王座位を奪取…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD43CQ5VD4UCVL03LM.html</guid>
-      <pubDate>Fri, 04 Dec 2026 10:21:40 +0000</pubDate>
+      <title>映画「VIVANT」初日観客100万人超 公開イベントに堺雅人ら：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD34DSKVD3UCVL03NM.html</link>
+      <description>TBS系の人気ドラマ「VIVANT（ヴィヴァン）」の映画が、4日に公開された。公開初日のイベントが東京都内で開かれ、主演の堺雅人さんや阿部寛さん、二宮和也さんらメインキャストが集結した。また、初日の…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD34DSKVD3UCVL03NM.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:42:23 +0000</pubDate>
     </item>
     <item>
       <title>ロシアの核開発施設で火災、5人死亡 「放射線量は正常」と当局：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD43F20VD4UHBI036M.html</link>
-      <description>ロシアのインタファクス通信は4日、ロシア西部ニジェゴロド州サロフにある核兵器の開発を行う研究機関の一角で火災などが発生し、施設の職員5人が死亡したと報じた。当局は、環境や住民に危険はないと主張し、原…</description>
+      <description>ロシアのインタファクス通信は4日、ロシア西部ニジェゴロド州サロフにある核兵器の開発を行う研究機関の一角で火災などが発生し、施設の職員5人が死亡したと報じた。当局は、生産施設にある火薬が自然爆発したと…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD43F20VD4UHBI036M.html</guid>
-      <pubDate>Fri, 04 Dec 2026 10:40:48 +0000</pubDate>
-    </item>
-    <item>
-      <title>共同通信記者が神戸市職員に暴力行為 市役所で情報公開請求中に：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD43G6TVD4OXIE050M.html</link>
-      <description>共同通信社は4日、大阪支社社会部に所属する男性記者（34）が、取材中に神戸市職員に対して暴力行為に及んだと発表した。男性記者は事実関係を認めており、自宅待機を命じたという。 共同通信社によると、男性…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD43G6TVD4OXIE050M.html</guid>
-      <pubDate>Fri, 04 Dec 2026 10:43:25 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 10:40:00 +0000</pubDate>
     </item>
     <item>
       <title>在日米軍、基地外の未明飲酒を原則禁止 外出・飲酒の新規則を発表：朝日新聞</title>
@@ -416,11 +395,32 @@
       <pubDate>Fri, 04 Dec 2026 11:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>奈良の山中に残る江戸時代の「おん祭」 後継者難で消えゆく神事相撲：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD404XHVD4POMB004M.html</link>
+      <description>相撲は、現在の大相撲に代表される競技相撲とは別に、農耕儀礼の神事相撲があったと考えられている。宮廷の年中行事に採り入れられ、相撲を取ることで豊作を占う相撲節会（すまいのせちえ）として平安時代まで続い…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD404XHVD4POMB004M.html</guid>
+      <pubDate>Fri, 04 Dec 2026 11:05:00 +0000</pubDate>
+    </item>
+    <item>
       <title>北朝鮮に無人機、「非常戒厳の口実」 尹氏に懲役23年、韓国高裁：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD43QNLVD4UHBI01YM.html</link>
       <description>北朝鮮に無人機（ドローン）を飛ばすよう韓国軍に指示し、南北間の緊張を高めようとしたとして、一般利敵などの罪に問われた韓国の尹錫悦（ユンソンニョル）前大統領に対し、ソウル高裁は4日、懲役30年とした一…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD43QNLVD4UHBI01YM.html</guid>
       <pubDate>Fri, 04 Dec 2026 11:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>11月の米国雇用統計、就業者数6千人減 市場予想を大きく下回る：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD44HZ2VD4UHBI00BM.html</link>
+      <description>米国の労働省が4日に発表した11月の雇用統計で、景気動向を反映しやすい非農業部門の就業者数（季節調整済み）は前月比6千人減となり、市場予想（9.0万人増）を大きく下回った。失業率は4.0%で、市場予…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD44HZ2VD4UHBI00BM.html</guid>
+      <pubDate>Fri, 04 Dec 2026 13:53:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>プーチン氏はG20に出席しない見通し トランプ氏が記者団に発言：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD44VWWVD4SFVU271M.html</link>
+      <description>トランプ米大統領は4日、ホワイトハウスで記者団の取材に応じ、フロリダ州マイアミで12月中旬に開かれる主要20カ国・地域（G20）首脳会議にロシアのプーチン大統領は出席しないとの見通しを述べた。 記者…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD44VWWVD4SFVU271M.html</guid>
+      <pubDate>Fri, 04 Dec 2026 15:15:44 +0000</pubDate>
     </item>
   </channel>
 </rss>
