@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:47:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 16:39:30 +0000</lastBuildDate>
     <item>
       <title>【参加募集】小中高をつなぐ情報教育 これからの学びと授業はどう変わる？ | 朝日新聞社 先生コネクト</title>
       <link>https://www.asahi.com/sensei-connect/articles/16978495</link>
@@ -57,6 +57,13 @@
       <description>南米3カ国を歴訪中のローマ教皇レオ14世は12日、ペルーの首都リマで市民らを前に演説した。通算20年以上にわたってペルーで活動し、ペルー国籍も持つ教皇の「帰郷」に街が沸いている。 「まるで自分の家に…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVCF11SYVCFSFVU2N4M.html</guid>
       <pubDate>Fri, 13 Nov 2026 04:17:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>カミングアウトは「告白」でなく「訂正」 「あ、そうですか」でいい：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVCK7RLDVCKULLI001M.html</link>
+      <description>■Re:Ron特集「時代のことば」 カミングアウト 自身のセクシュアリティーを公にしたり、誰かに伝えたりする「カミングアウト」。最近、スポーツ選手が公表したことで話題になりました。「隠さずに生きていけ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCK7RLDVCKULLI001M.html</guid>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 +0000</pubDate>
     </item>
     <item>
       <title>「右か左か」は「上か下か」へ 次期大統領選カギはテック右派の動向：朝日新聞</title>
@@ -115,25 +122,11 @@
       <pubDate>Wed, 02 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>「知ったつもり」の米国 自由？豊か？日大芸術学部生が映画祭で問う：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVCV1ST8VCVULLI002M.html</link>
-      <description>2026年で16回目を迎える日本大学芸術学部映画学科の学生による「日芸映画祭」が12月5日から、東京・渋谷で開催される。今回のテーマは「アメリカとは何だったのか」。映画批評を学ぶ14人の学生の「アメ…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCV1ST8VCVULLI002M.html</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>45歳看護師、今度はケニア 14年ぶり協力隊「意気込みすぎない」：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVCZ2PWWVCZPUUB00DM.html</link>
       <description>45歳の看護師が、14年ぶりに海外での新たなチャレンジに飛び立つ。鳥取県米子市の金山泰葉さんが向かうのはアフリカ東部のケニア。国際協力機構（JICA）の海外協力隊員として2年間、子どもたちの生活改善…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVCZ2PWWVCZPUUB00DM.html</guid>
       <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>子どものはしか、治ったはずが 数年間ウイルス潜伏、歩行や会話困難に：朝日新聞</title>
-      <link>https://www.asahi.com/articles/DA3S16600404.html</link>
-      <description>今年に入り、麻疹（はしか）の患者が増えている。発熱やせきなどの風邪症状がみられる感染症だが、ごくまれに数年～十数年後に認知機能の低下や運動障害を生じる難病「亜急性硬化性全脳炎（ＳＳＰＥ）」を発病する…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/DA3S16600404.html</guid>
-      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
     </item>
     <item>
       <title>完成間近で建築確認取り消し→「塩漬け」マンション、低く建て替えへ：朝日新聞</title>
@@ -143,18 +136,18 @@
       <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>子どものはしか、治ったはずが 数年間ウイルス潜伏、歩行や会話困難に：朝日新聞</title>
+      <link>https://www.asahi.com/articles/DA3S16600404.html</link>
+      <description>今年に入り、麻疹（はしか）の患者が増えている。発熱やせきなどの風邪症状がみられる感染症だが、ごくまれに数年～十数年後に認知機能の低下や運動障害を生じる難病「亜急性硬化性全脳炎（ＳＳＰＥ）」を発病する…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/DA3S16600404.html</guid>
+      <pubDate>Wed, 02 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>モバイルマネーで保険料集め 月360円で病院に行けるケニアの挑戦：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVCZ3419VCZUHMC00PM.html</link>
       <description>■【GLOBE特集】「みんなに医療」のキセキ（1）=全6回 ケニアはアフリカで、ユニバーサル・ヘルス・カバレッジ（UHC、医療の皆保障）の実現に向けての「フロントランナー」だと評されている。2024年…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVCZ3419VCZUHMC00PM.html</guid>
       <pubDate>Thu, 03 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>宇宙人に「肩をたたかれた」 甲府UFO事件の少年、51年後の証言：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVCY2BWPVCYUCVL01MM.html</link>
-      <description>未確認飛行物体、UFO。51年前の1975年、小学生2人がブドウ畑に着陸したUFOと、中から降りてきた「宇宙人」を目撃したとされる出来事があった。「甲府事件」と呼ばれる。少年は何を見たのか？ 長い沈…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCY2BWPVCYUCVL01MM.html</guid>
-      <pubDate>Thu, 03 Dec 2026 03:24:41 +0000</pubDate>
     </item>
     <item>
       <title>辞職の福岡県議会・中尾前副議長、金銭授受証言の吉松氏らを刑事告訴：朝日新聞</title>
@@ -171,6 +164,13 @@
       <pubDate>Thu, 03 Dec 2026 15:05:00 +0000</pubDate>
     </item>
     <item>
+      <title>パワー半導体世界1位と2位のCEOが来日 日本市場に熱視線のわけ：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD22Q0YVD2ULFA02BM.html</link>
+      <description>半導体の世界大手が、日本の製造業に熱い視線を送っている。電力や電圧を制御する「パワー半導体」で世界シェア1位と2位の欧米企業のトップが相次いで来日し、日本企業との協業を進める考えを強調した。機械を自…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD22Q0YVD2ULFA02BM.html</guid>
+      <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>高橋塁選手からゲイ公表前に相談 レズビアンの元選手が渡したバトン：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVCT3TF9VCTUTQP02BM.html</link>
       <description>9月末、元バレーボール選手で、自身がレズビアン（女性の同性愛者）であることを公にしている滝沢ななえさん（39）は、バレー男子の高橋塁選手（26）=サントリーサンバーズ大阪=に祝福のメッセージを送った…</description>
@@ -185,17 +185,17 @@
       <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>宇宙兵器の開発競う米中ロ 米識者が心配する「宇宙ゴミの雲」：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD22J68VD2UHBI006M.html</link>
-      <description>複数のドイツメディアは11月、ロシアが年内に核兵器を搭載した人工衛星を打ち上げる可能性があると報じました。一方、トロイ・メインク米空軍長官は9月、米国が宇宙空間に兵器を配備している事実を初めて認めま…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD22J68VD2UHBI006M.html</guid>
-      <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>「核抑止に異議申し立て」焦点 核禁条約会議、国際法学者の指摘：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD37WG0VD3PITB00MM.html</link>
       <description>米ニューヨークで開かれている核兵器禁止条約の再検討会議。会議の焦点や条約をかたちづくる理念について、現地で市民団体のフォーラムなどに参加している国際反核法律家協会の山田寿則理事に、日本から出発する前…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD37WG0VD3PITB00MM.html</guid>
+      <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>宇宙兵器の開発競う米中ロ 米識者が心配する「宇宙ゴミの雲」：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD22J68VD2UHBI006M.html</link>
+      <description>複数のドイツメディアは11月、ロシアが年内に核兵器を搭載した人工衛星を打ち上げる可能性があると報じました。一方、トロイ・メインク米空軍長官は9月、米国が宇宙空間に兵器を配備している事実を初めて認めま…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD22J68VD2UHBI006M.html</guid>
       <pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
@@ -220,25 +220,11 @@
       <pubDate>Fri, 04 Dec 2026 07:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>（大竹しのぶ まあいいか：５００）兄を書き、兄を知って：朝日新聞</title>
-      <link>https://www.asahi.com/articles/DA3S16601802.html</link>
-      <description>２０１３年４月から始まったこのコラム、今日で、なんと５００回目を数えることになりました。毎週読んでくださる読者の方がいてくださるからこそで心から感謝しております。 １３年と言ったら、小学生だった子ど…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/DA3S16601802.html</guid>
-      <pubDate>Fri, 04 Dec 2026 07:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>制度を使っても払えない医療費 男性はぜんそく治療薬を辞退した：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD11W2ZVD1OXIE02BM.html</link>
-      <description>大阪市の男性（67）は電動アシスト自転車に乗って、取材場所までやってきた。 「これで街を走るのが、楽しくてね」。大阪府南部の泉州方面まで足を延ばすこともあるという。 しかし、今年6月から、心からサイ…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD11W2ZVD1OXIE02BM.html</guid>
-      <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>棋士たちに挑戦！ 詰将棋・詰碁：朝日新聞</title>
-      <link>https://www.asahi.com/articles/DA3S16602017.html</link>
-      <description>■詰将棋出題・伊藤果八段初級（５手詰め） ■詰碁出題・山田規三生九段中級（黒先白死） ■詰碁・詰将棋、解答 ＜囲碁＞ 黒１、白２と換わって黒３が好手順。白４なら黒５、７で仕留める。続いて白ａに黒ｂ、…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/DA3S16602017.html</guid>
-      <pubDate>Fri, 04 Dec 2026 20:00:00 +0000</pubDate>
+      <title>映画「VIVANT」初日観客100万人超 公開イベントに堺雅人ら：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD34DSKVD3UCVL03NM.html</link>
+      <description>TBS系の人気ドラマ「VIVANT（ヴィヴァン）」の映画が、4日に公開された。公開初日のイベントが東京都内で開かれ、主演の堺雅人さんや阿部寛さん、二宮和也さんらメインキャストが集結した。また、初日の…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD34DSKVD3UCVL03NM.html</guid>
+      <pubDate>Fri, 04 Dec 2026 09:42:23 +0000</pubDate>
     </item>
     <item>
       <title>AIで「自律化」するドローン兵器 開発者が「死ぬほど恐れる」未来：朝日新聞</title>
@@ -290,6 +276,13 @@
       <pubDate>Fri, 04 Dec 2026 22:42:58 +0000</pubDate>
     </item>
     <item>
+      <title>クマ食べた、想像絶するうまさ 「命を無駄にしない」食文化に接した：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD12G2XVD1UUHB007M.html</link>
+      <description>人家や畑などへの出没が大きな問題になっているクマ。栃木には、猟で捕ったクマを食す文化が伝統的に残る地域があると耳にした。せっかくの命なのだから、ありがたく、おいしくいただく――。とても理にかなってい…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD12G2XVD1UUHB007M.html</guid>
+      <pubDate>Fri, 04 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>都立五日市高校長から受験生へ 豊かな自然と新しい学びで育む地域愛：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVCW3CCYVCWOXIE044M.html</link>
       <description>■都立五日市高校（東京都あきる野市）松﨑真理子校長 都立五日市高校は、島嶼（とうしょ）を除き、都内で最も西にある高校です。緑に包まれ、そばには秋川渓谷があります。豊かな自然環境を生かし、地域を丸ごとキ…</description>
@@ -339,6 +332,13 @@
       <pubDate>Sat, 05 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>シャコタン、ドリフト族…不正改造車を峠で取り締まり 神奈川県警：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVCW3HRFVCWULOB01KM.html</link>
+      <description>「走り屋」が集まる神奈川県清川村の峠付近で11月15日、神奈川県警の捜査員ら約50人態勢の大がかりな不正改造車の取り締まりが行われた。 未明の峠近くの駐車場では、ロータリーにスポーツカー10台が集結…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCW3HRFVCWULOB01KM.html</guid>
+      <pubDate>Sat, 05 Dec 2026 02:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>富士山の宝永噴火で集落埋没、静岡・小山町で6日に現地説明会：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD44FSLVD4UTPB00FM.html</link>
       <description>1707年の富士山「宝永噴火」による火砕物に埋もれた家屋の発掘調査が、静岡県小山町須走で進められている。6日午後1～3時には、調査結果を紹介する現地説明会が開かれる。 発掘現場は、江戸時代の須走村が…</description>
@@ -346,17 +346,10 @@
       <pubDate>Sat, 05 Dec 2026 02:00:01 +0000</pubDate>
     </item>
     <item>
-      <title>将棋の谷川浩司十七世名人、神戸と共に50年 心に残る四つの場面：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD41VPYVD4UCVL03DM.html</link>
-      <description>神戸市出身・在住の将棋棋士、谷川浩司十七世名人（64）が20日、現役棋士として、まる50年の節目を迎える。実力制名人戦で通算5期以上を獲得し、永世名人資格を得た棋士は6人いるが、関西を拠点とし続ける…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD41VPYVD4UCVL03DM.html</guid>
-      <pubDate>Sat, 05 Dec 2026 02:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>焼かれた祖父の死願ってしまった 憎んだ国で訴え「同じ思いさせぬ」：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD40BYFVD4PTIL009M.html</link>
-      <description>アメリカには過去3回渡った。 8歳の自分が家族と暮らしていた街に、原爆を落としたかつての敵国。 行きたくなかったが、「核なき世界」をめざすため、核保有国の人たちにこそ体験を伝えねばと考えてきた。 1…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD40BYFVD4PTIL009M.html</guid>
+      <title>根っこや葉っぱ煎じる産婆、医療機関への仲介役に お産が変わった：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVCZ34YWVCZUHMC00RM.html</link>
+      <description>■【GLOBE特集】「みんなに医療」のキセキ（3）=全6回 誰もが適切な医療を受けられる「ユニバーサル・ヘルス・カバレッジ（UHC）」の達成には、制度や施設を整備するだけでなく、住民の理解を広げ、適切…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCZ34YWVCZUHMC00RM.html</guid>
       <pubDate>Sat, 05 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
@@ -367,10 +360,10 @@
       <pubDate>Sat, 05 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>根っこや葉っぱ煎じる産婆、医療機関への仲介役に お産が変わった：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVCZ34YWVCZUHMC00RM.html</link>
-      <description>■【GLOBE特集】「みんなに医療」のキセキ（3）=全6回 誰もが適切な医療を受けられる「ユニバーサル・ヘルス・カバレッジ（UHC）」の達成には、制度や施設を整備するだけでなく、住民の理解を広げ、適切…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCZ34YWVCZUHMC00RM.html</guid>
+      <title>焼かれた祖父の死願ってしまった 憎んだ国で訴え「同じ思いさせぬ」：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD40BYFVD4PTIL009M.html</link>
+      <description>アメリカには過去3回渡った。 8歳の自分が家族と暮らしていた街に、原爆を落としたかつての敵国。 行きたくなかったが、「核なき世界」をめざすため、核保有国の人たちにこそ体験を伝えねばと考えてきた。 1…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD40BYFVD4PTIL009M.html</guid>
       <pubDate>Sat, 05 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
