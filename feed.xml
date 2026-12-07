@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 12:53:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 16:51:18 +0000</lastBuildDate>
     <item>
       <title>パラグアイ大統領に弾劾と刑事訴追の恐れ 大手銀行の経営破綻めぐり：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVC62RP9VC6BQBQ0NZM.html</link>
@@ -43,6 +43,13 @@
       <description>無料ウェビナー「世の中のできごとを自分に引き寄せる 社会の創り手を育む新聞活用 ～次期学習指導要領を見据えて～」を12月８日（火）19:30から開催します。講師は、一般社団法人メディア教育研究室代表理事、国際大学GLOCOM客員研究員の今度珠美さんです。</description>
       <guid isPermaLink="false">https://www.asahi.com/sensei-connect/articles/17012292</guid>
       <pubDate>Mon, 16 Nov 2026 01:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「右か左か」は「上か下か」へ 次期大統領選カギはテック右派の動向：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVCM1SZPVCMULLI003M.html</link>
+      <description>米民主党の勝利は「青い波（blue wave）」の想定を超えて「青い津波（blue tsunami）」に達した。アメリカの右派の政治思想に詳しい神戸大学教授の井上弘貴さんも、中間選挙の結果を重く受け…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCM1SZPVCMULLI003M.html</guid>
+      <pubDate>Thu, 26 Nov 2026 06:00:00 +0000</pubDate>
     </item>
     <item>
       <title>核兵器禁止条約の初の再検討会議、「政治宣言」で閉幕 現場から詳報：朝日新聞</title>
@@ -122,13 +129,6 @@
       <pubDate>Sat, 05 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>改姓の「痛み」はなぜ語りにくいのか 「喪失感」と「違和感」の正体：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD11TF7VD1ULLI00MM.html</link>
-      <description>結婚して姓が変わることに、違和感や喪失感を抱く人がいます。しかし、そうした思いは、これまであまり表立って語られてこないままでした。なぜ改姓をめぐる「痛み」は、社会の問題として語られにくいのでしょうか…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD11TF7VD1ULLI00MM.html</guid>
-      <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>核禁条約再検討会議、対話姿勢強める 政治宣言、実効性重視も強調：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD52TNGVD5UHBI007M.html</link>
       <description>米ニューヨークで開かれていた核兵器禁止条約で初となる再検討会議が4日、閉幕した。核兵器が決して使われてはならないという規範「核のタブー」が世界で大きく揺らぐなか、核兵器を持たない多くの国々が改めて懸…</description>
@@ -157,13 +157,6 @@
       <pubDate>Sat, 05 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>VIVANTの悪徳警官は誇張？ タイで記者が聞いた…汚職の実態：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVCS36MMVCSDIFI00JM.html</link>
-      <description>ドラマで描かれる悪徳警官や権力者との癒着は、たいてい「お話だから」と割り引いて見るものです。2025年の腐敗認識の調査で182の国・地域中116位だったタイでは、その視点がどこまで必要なのでしょうか。…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCS36MMVCSDIFI00JM.html</guid>
-      <pubDate>Sat, 05 Dec 2026 21:50:00 +0000</pubDate>
-    </item>
-    <item>
       <title>クマ出没2人けが、銃で1頭駆除 わなから逃走？前橋市長「おわび」：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD57J3BVD5UHNB006M.html</link>
       <description>前橋市は6日午後、クマ1頭に緊急銃猟を実施した、と発表した。同日朝から市内で相次いで目撃されており、襲われた2人が負傷した。市は、11月に子グマと一緒に見つかり、排水路へ逃げ込んでいた個体と同一とみ…</description>
@@ -178,17 +171,17 @@
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ノーベル平和賞ピレイ氏会見 南ア「名誉白人」だった日本人への思い：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD16TNNVD1UHBI004M.html</link>
-      <description>今年のノーベル平和賞に選ばれた南アフリカの法律家ナビ・ピレイ氏（85）が、オンラインで朝日新聞のインタビューに応じた。かつてアパルトヘイト（人種隔離）政策を進めた南ア政府を、日本人が「名誉白人」とし…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD16TNNVD1UHBI004M.html</guid>
-      <pubDate>Sun, 06 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>アパルトヘイトの国、歩けなかったビーチ 震える体で「正義」訴えた：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD23HNJVD2UHBI005M.html</link>
       <description>インド洋の白波が砂浜に打ち寄せる。南アフリカ東部ダーバンのビーチを様々な肌の色の人たちが素足で歩いていく。後に残る無数の足跡からは肌の色などわからない。 「私たちはビーチで自由に散歩することも泳ぐこ…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD23HNJVD2UHBI005M.html</guid>
+      <pubDate>Sun, 06 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ノーベル平和賞ピレイ氏会見 南ア「名誉白人」だった日本人への思い：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD16TNNVD1UHBI004M.html</link>
+      <description>今年のノーベル平和賞に選ばれた南アフリカの法律家ナビ・ピレイ氏（85）が、オンラインで朝日新聞のインタビューに応じた。かつてアパルトヘイト（人種隔離）政策を進めた南ア政府を、日本人が「名誉白人」とし…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD16TNNVD1UHBI004M.html</guid>
       <pubDate>Sun, 06 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
@@ -204,13 +197,6 @@
       <description>■ウクライナPEN会長・ボロディミル・エルモレンコさんに聞く ウクライナを代表する思想家の一人で、作家やジャーナリストらでつくるNGO「ウクライナPEN」会長のボロディミル・エルモレンコ氏が11月20…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD27QYQVD2ULLI00BM.html</guid>
       <pubDate>Sun, 06 Dec 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>「おもいこめ」8歳が投稿した自慢のじいじ 会って知った意外な半生：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVCS21XKVCSULLI002M.html</link>
-      <description>11月中旬、ある新聞投稿がSNSで注目を集めた。 タイトルは「じいじと、のう家をしています」。 群馬県高崎市に住む小学2年生・大河原葉（よう）さん（8）が書いたものだ。 ◇ ぼくは、のう家をし…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCS21XKVCSULLI002M.html</guid>
-      <pubDate>Sun, 06 Dec 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
       <title>「子どもを支える」約束後に連絡途絶え…「出自を知りたい」願う子も：朝日新聞</title>
@@ -290,6 +276,13 @@
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>VIVANT、残された40秒の謎 映画化は「テレビ天動説の崩壊」：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD17HLYVD1UCVL00TM.html</link>
+      <description>最終回の残り約40秒で謎を残し、その直後に映画化を告げたTBS系ドラマ「VIVANT」。毎週、SNSで考察が飛び交った諜報（ちょうほう）組織「別班」をめぐる物語は、テレビから劇場へ舞台を移す。メディ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD17HLYVD1UCVL00TM.html</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>「ロシアの核兵器を半減させた男」MIT物理学者がこだわったルール：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVCM2T7NVCMPTIL01NM.html</link>
       <description>最初に向かったのは、核兵器とは無縁の大自然に囲まれた観光地だった。 米西部ワイオミング州のジャクソンホール。 5月中旬に空港におりたつと、山頂に雪がのこる山並みから寒風が吹いていた。 気温は摂氏0度…</description>
@@ -311,17 +304,17 @@
       <pubDate>Mon, 07 Dec 2026 01:00:21 +0000</pubDate>
     </item>
     <item>
-      <title>「米朝は膠着し、中朝は深化し続ける」 米識者が見た中朝首脳会談：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD47FT9VD4UHBI01QM.html</link>
-      <description>北朝鮮の金正恩（キムジョンウン）総書記が初めて中国を国賓として訪問し、12月1日に北京で習近平（シーチンピン）国家主席と会談しました。金氏との再会談に意欲を示すトランプ米大統領との首脳会談も実現する…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD47FT9VD4UHBI01QM.html</guid>
-      <pubDate>Mon, 07 Dec 2026 02:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>欧州急進右派が再編へ？ 連携する「自国第一」、日本との接点も：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD63GN4VD6UHBI03CM.html</link>
       <description>「自国第一」を掲げる政治勢力が、国境を越えて連携を深めています。イタリアのメローニ首相とフランスの急進右派政党「国民連合」のルペン氏が接近し、ヨーロッパの右派政党との接触を図る日本の政党も出ています…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD63GN4VD6UHBI03CM.html</guid>
+      <pubDate>Mon, 07 Dec 2026 02:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「米朝は膠着し、中朝は深化し続ける」 米識者が見た中朝首脳会談：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD47FT9VD4UHBI01QM.html</link>
+      <description>北朝鮮の金正恩（キムジョンウン）総書記が初めて中国を国賓として訪問し、12月1日に北京で習近平（シーチンピン）国家主席と会談しました。金氏との再会談に意欲を示すトランプ米大統領との首脳会談も実現する…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD47FT9VD4UHBI01QM.html</guid>
       <pubDate>Mon, 07 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
@@ -346,25 +339,11 @@
       <pubDate>Mon, 07 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>海外視察の不正問題で蔵内勇夫前議長がコメント 「心からおわび」：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD710WYVD7TIPE00HM.html</link>
-      <description>福岡県議会の海外視察で本来は議員らが負担すべき費用が公金から支出されていた問題について、蔵内勇夫前議長=議員辞職=は7日、「重大な問題が指摘されていることを、大変重く受け止めております。県議会に対す…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD710WYVD7TIPE00HM.html</guid>
-      <pubDate>Mon, 07 Dec 2026 03:22:48 +0000</pubDate>
-    </item>
-    <item>
       <title>皇后さま、63歳の誕生日 7日からの皇室の予定：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD42W46VD4UTIL01HM.html</link>
       <description>天皇、皇后両陛下や皇族方の予定を毎週更新します。皇室の方々は様々な行事や式典、宮中祭祀（さいし）などで多忙な日々を送っています。紙面では掲載しきれない公務も紹介します。 宮内庁は12月7日（月）から…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD42W46VD4UTIL01HM.html</guid>
       <pubDate>Mon, 07 Dec 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>VIVANT、公開3日間の興収58億円で歴代1位 動員358万人：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD43PX8VD4UCVL03WM.html</link>
-      <description>TBS系人気ドラマの続編で4日に公開された映画「VIVANT（ヴィヴァン）」が、公開3日間（4～6日）で動員358万人、興行収入58億円を記録した。配給の東宝が7日、発表した。公開初日の4日は動員1…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD43PX8VD4UCVL03WM.html</guid>
-      <pubDate>Mon, 07 Dec 2026 04:02:21 +0000</pubDate>
     </item>
     <item>
       <title>愛車も仲間も奪われた 相次ぐ民間被害、鳴りやまぬ警報 ウクライナ：朝日新聞</title>
@@ -385,6 +364,13 @@
       <link>https://www.asahi.com/articles/ASVD71SP0VD7USPT00LM.html</link>
       <description>■論説委員コラム「序破急」 あの日、おびただしい数の消防車両が周囲に集まっていた小さなビルは、閉鎖され、テナントが入っていなかった。大阪・北新地。周囲を人々が行き交い、惨劇をうかがわせるものは見当たら…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD71SP0VD7USPT00LM.html</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>酒蔵の4割、日本酒造りに水道水使用 品質安定「カルキ臭さ」もなし：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVCZ3G07VCZPITB016M.html</link>
+      <description>水道水で造った日本酒を、広島市水道局が売り出した。どんな味がするのだろうか。早速購入し瓶を開封すると、純米大吟醸の華やかな香りが漂う。口にするとお米の甘みが広がり、後味さっぱり。一緒に飲んだ同僚から…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCZ3G07VCZPITB016M.html</guid>
       <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
     </item>
     <item>
@@ -414,6 +400,20 @@
       <description>トランプ米政権がTikTokとの訴訟で得た和解金3億ドル（約480億円）を、凱旋門建設といったトランプ氏が推し進める首都の改造計画に投入していたと、複数の米メディアが6日までに報じた。訴訟内容と無関…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD72TJMVD7UHBI00HM.html</guid>
       <pubDate>Mon, 07 Dec 2026 10:50:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>西山朋佳白玲が就位式 来春から棋士「変わらず、真摯な気持ちで」：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD73R10VD7UCVL041M.html</link>
+      <description>将棋の第6期白玲就位式（ヒューリック主催）が7日に都内で開催され、西山朋佳白玲（31）=清麗・女流名人・女流王将と合わせ女流四冠=に就位状が贈られた。 西山白玲は8～10月の七番勝負で福間香奈女流四…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD73R10VD7UCVL041M.html</guid>
+      <pubDate>Mon, 07 Dec 2026 11:23:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>上海市トップに張国清副首相 「重大な規律違反」陳吉寧氏は解任か：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD74CT0VD7UHBI016M.html</link>
+      <description>中国共産党は7日、重大な規律違反などの疑いで調査を受けている上海市トップの陳吉寧（チェンチーニン）市党委員会書記（62）の後任として、張国清副首相（62）を兼任させる人事を発表した。陳氏は事実上の解…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD74CT0VD7UHBI016M.html</guid>
+      <pubDate>Mon, 07 Dec 2026 13:11:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
