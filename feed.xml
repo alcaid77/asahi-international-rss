@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:59:54 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:03:52 +0000</lastBuildDate>
     <item>
       <title>パラグアイ大統領に弾劾と刑事訴追の恐れ 大手銀行の経営破綻めぐり：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVC62RP9VC6BQBQ0NZM.html</link>
@@ -59,25 +59,18 @@
       <pubDate>Mon, 30 Nov 2026 15:11:00 +0000</pubDate>
     </item>
     <item>
-      <title>「知ったつもり」の米国 自由？豊か？日大芸術学部生が映画祭で問う：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVCV1ST8VCVULLI002M.html</link>
-      <description>2026年で16回目を迎える日本大学芸術学部映画学科の学生による「日芸映画祭」が12月5日から、東京・渋谷で開催される。今回のテーマは「アメリカとは何だったのか」。映画批評を学ぶ14人の学生の「アメ…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCV1ST8VCVULLI002M.html</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>裏切り、寝返り、クーデター イスラエル連立交渉、舞台裏の政治劇：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD442JWVD4UHBI032M.html</link>
-      <description>イスラエルで中道野党ヤシャルのアイゼンコット党首が主導する連立交渉の期限が6日に迫っている。「脱ネタニヤフ政権」を目指す裏側で、激しい政治ゲームが繰り広げられている。 1日夜、アイゼンコット氏の陣営…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD442JWVD4UHBI032M.html</guid>
-      <pubDate>Sat, 05 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>現地と日本の橋渡し役に ガザに派遣された救急医の思い：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD22WB9VD2UHMC001M.html</link>
       <description>パレスチナ自治区ガザで破壊されたシファ病院が、玩具のブロックで再現されていた。国境なき医師団（MSF）の救急医・森岡慎也さん（42）は、11月に東京で開催されたMSF日本の企画展に足を運ぶと、記憶が…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD22WB9VD2UHMC001M.html</guid>
       <pubDate>Sat, 05 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>改姓の「痛み」はなぜ語りにくいのか 「喪失感」と「違和感」の正体：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD11TF7VD1ULLI00MM.html</link>
+      <description>結婚して姓が変わることに、違和感や喪失感を抱く人がいます。しかし、そうした思いは、これまであまり表立って語られてこないままでした。なぜ改姓をめぐる「痛み」は、社会の問題として語られにくいのでしょうか…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD11TF7VD1ULLI00MM.html</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>核禁条約会議、採択された政治宣言の意義は ICAN川崎哲氏に聞く：朝日新聞</title>
@@ -94,6 +87,13 @@
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>ノーベル平和賞ピレイ氏会見 南ア「名誉白人」だった日本人への思い：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD16TNNVD1UHBI004M.html</link>
+      <description>今年のノーベル平和賞に選ばれた南アフリカの法律家ナビ・ピレイ氏（85）が、オンラインで朝日新聞のインタビューに応じた。かつてアパルトヘイト（人種隔離）政策を進めた南ア政府を、日本人が「名誉白人」とし…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD16TNNVD1UHBI004M.html</guid>
+      <pubDate>Sun, 06 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>アパルトヘイトの国、歩けなかったビーチ 震える体で「正義」訴えた：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD23HNJVD2UHBI005M.html</link>
       <description>インド洋の白波が砂浜に打ち寄せる。南アフリカ東部ダーバンのビーチを様々な肌の色の人たちが素足で歩いていく。後に残る無数の足跡からは肌の色などわからない。 「私たちはビーチで自由に散歩することも泳ぐこ…</description>
@@ -101,11 +101,11 @@
       <pubDate>Sun, 06 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ノーベル平和賞ピレイ氏会見 南ア「名誉白人」だった日本人への思い：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD16TNNVD1UHBI004M.html</link>
-      <description>今年のノーベル平和賞に選ばれた南アフリカの法律家ナビ・ピレイ氏（85）が、オンラインで朝日新聞のインタビューに応じた。かつてアパルトヘイト（人種隔離）政策を進めた南ア政府を、日本人が「名誉白人」とし…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD16TNNVD1UHBI004M.html</guid>
-      <pubDate>Sun, 06 Dec 2026 01:00:00 +0000</pubDate>
+      <title>仏壇裏にあった「母の遺言書」筆跡が不自然 偽造疑った長女と次男：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD20HN8VD2ULLI004M.html</link>
+      <description>実家から出てきた「母の遺言書」は本物か、偽造されたものか――。約1億2千万円の遺産をめぐり、東京都内の60代の3人きょうだいが「争続」を繰り広げたケースを取材した。 事情に詳しい税理士によると、きょ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD20HN8VD2ULLI004M.html</guid>
+      <pubDate>Sun, 06 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
       <title>「世界は再び帝国化する」ウクライナ思想家が警告する日本への脅威：朝日新聞</title>
@@ -136,11 +136,11 @@
       <pubDate>Mon, 07 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>NYで中国系移民が暴行され死亡、アジア系に動揺と怒り 市民がデモ：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD705M9VD7UHBI001M.html</link>
-      <description>米ニューヨークの地下鉄で中国人移民の男性が帰宅途中に若者3人から暴行を受けて死亡する事件があり、アジア系コミュニティーを中心に動揺や怒りが広がっている。警察は現時点でヘイトクライムとはみなしていない…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD705M9VD7UHBI001M.html</guid>
-      <pubDate>Mon, 07 Dec 2026 03:00:00 +0000</pubDate>
+      <title>海外視察の不正問題で蔵内勇夫前議長がコメント 「心からおわび」：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD710WYVD7TIPE00HM.html</link>
+      <description>福岡県議会の海外視察で本来は議員らが負担すべき費用が公金から支出されていた問題について、蔵内勇夫前議長=議員辞職=は7日、「重大な問題が指摘されていることを、大変重く受け止めております。県議会に対す…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD710WYVD7TIPE00HM.html</guid>
+      <pubDate>Mon, 07 Dec 2026 03:22:48 +0000</pubDate>
     </item>
     <item>
       <title>「辞めない、戦う」 追い詰められたネタニヤフ首相、逆転へ勝算は？：朝日新聞</title>
@@ -157,11 +157,25 @@
       <pubDate>Mon, 07 Dec 2026 10:17:59 +0000</pubDate>
     </item>
     <item>
+      <title>西山朋佳白玲が就位式 来春から棋士「変わらず、真摯な気持ちで」：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD73R10VD7UCVL041M.html</link>
+      <description>将棋の第6期白玲就位式（ヒューリック主催）が7日に都内で開催され、西山朋佳白玲（31）=清麗・女流名人・女流王将と合わせ女流四冠=に就位状が贈られた。 西山白玲は8～10月の七番勝負で福間香奈女流四…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD73R10VD7UCVL041M.html</guid>
+      <pubDate>Mon, 07 Dec 2026 11:23:02 +0000</pubDate>
+    </item>
+    <item>
       <title>がんで休職の52歳、赤字の家計支えた320万円 医療保険は必要か：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD30D0MVD3UTFL00GM.html</link>
       <description>「高額療養費制度があるから、民間の保険は必要ない」。SNS上でそんな書き込みを目にします。実際にはどうなのでしょうか？ 記者（58）はステージ4のがんになり、約2年間休職しました。医療費の自己負担は…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD30D0MVD3UTFL00GM.html</guid>
       <pubDate>Mon, 07 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>レイプは戦争犯罪 ピレイ氏が築いた国際司法の先例「自由のために」：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD34V6QVD3UHBI007M.html</link>
+      <description>東アフリカの小国ルワンダは「千の丘の国」とも呼ばれ、折り重なって続く山々の斜面に茶畑が広がっている。ここで1994年、100日間で80万人以上が犠牲になるジェノサイド（集団殺害）が起きた。 性暴力も…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD34V6QVD3UHBI007M.html</guid>
+      <pubDate>Tue, 08 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
       <title>次の国連事務総長は誰に？ 異例の混迷、現職退任まで1カ月切る：朝日新聞</title>
@@ -178,25 +192,11 @@
       <pubDate>Tue, 08 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>レイプは戦争犯罪 ピレイ氏が築いた国際司法の先例「自由のために」：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD34V6QVD3UHBI007M.html</link>
-      <description>東アフリカの小国ルワンダは「千の丘の国」とも呼ばれ、折り重なって続く山々の斜面に茶畑が広がっている。ここで1994年、100日間で80万人以上が犠牲になるジェノサイド（集団殺害）が起きた。 性暴力も…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD34V6QVD3UHBI007M.html</guid>
-      <pubDate>Tue, 08 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>ICC会議閉幕、制裁の強化に危機感共有 米との交渉方針は定まらず：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD804KYVD8UHBI00CM.html</link>
       <description>オランダ・ハーグで11月30日から開かれていた国際刑事裁判所（ICC）締約国会議の年次会合が7日、閉幕した。米国のトランプ政権によるICCへの制裁が強まる中、強い危機感が共有された。制裁撤回を最優先…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD804KYVD8UHBI00CM.html</guid>
       <pubDate>Tue, 08 Dec 2026 01:05:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>習氏も経験した上海トップに求められる能力は 最高指導部への登竜門：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD835W1VD8UHBI016M.html</link>
-      <description>中国共産党の最高指導部に入るための重要な通過点と位置づけられる上海トップの市党委書記に、張国清副首相（62）が就任した。張氏は国有企業の経営者として頭角を現し、習近平（シーチンピン）国家主席が進める…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD835W1VD8UHBI016M.html</guid>
-      <pubDate>Tue, 08 Dec 2026 10:45:00 +0000</pubDate>
     </item>
     <item>
       <title>「時間かけても正義を」ICC組織守る選択肢 越智萌・准教授に聞く：朝日新聞</title>
@@ -213,6 +213,13 @@
       <pubDate>Tue, 08 Dec 2026 15:51:00 +0000</pubDate>
     </item>
     <item>
+      <title>夫婦がタワマンの窓ガラスを無断交換→管理組合「元に戻せ」 判決は：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD80J53VD8UTIL016M.html</link>
+      <description>タワーマンションの一室を買った夫婦が、自室の窓ガラスを高性能のものに交換したところ、管理組合から「原状回復（元の状態に戻すこと）」を求められた。夫婦は「そんな義務はないはずだ」と争い、裁判沙汰に。リ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD80J53VD8UTIL016M.html</guid>
+      <pubDate>Tue, 08 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>孫悟空や李白に会える？中国で人気のキャスト AI時代に光る人の力：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD42HRXVD4UEFT004M.html</link>
       <description>「バナナ、りんご、なし！」 漢服姿のキャスト、林煜さん（36）は、そう声を張り上げながら、かごの中から果物を一つ取り出した。中国東北部・遼寧省瀋陽のテーマパーク「東北有戯」の園内の通りで行われていた…</description>
@@ -220,11 +227,11 @@
       <pubDate>Tue, 08 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>夫婦がタワマンの窓ガラスを無断交換→管理組合「元に戻せ」 判決は：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD80J53VD8UTIL016M.html</link>
-      <description>タワーマンションの一室を買った夫婦が、自室の窓ガラスを高性能のものに交換したところ、管理組合から「原状回復（元の状態に戻すこと）」を求められた。夫婦は「そんな義務はないはずだ」と争い、裁判沙汰に。リ…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD80J53VD8UTIL016M.html</guid>
-      <pubDate>Tue, 08 Dec 2026 21:00:00 +0000</pubDate>
+      <title>ポリティカルパン、石原さとみと香取慎吾の対決が問う民主主義の危機：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD71H38VD7UCVL031M.html</link>
+      <description>政治を題材にしたドラマをどうすれば見てもらえるか。脚本家の野木亜紀子が出した答えは、石原さとみが演じる大泥棒・如月（きさらぎ）弥生が首相官邸の金庫にある「官房機密費」を盗む話だった。フジテレビ系「ポ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD71H38VD7UCVL031M.html</guid>
+      <pubDate>Tue, 08 Dec 2026 21:50:00 +0000</pubDate>
     </item>
     <item>
       <title>ある動物への迷惑行為で罰金刑、その内容は？ 一般常識・時事クイズ：朝日新聞</title>
@@ -234,31 +241,17 @@
       <pubDate>Tue, 08 Dec 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>教師に絵を破られ不登校に…少女が大人になってつくった「自由な国」：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD73CL5VD7OXIE01WM.html</link>
-      <description>東京都墨田区には、千葉大学のサテライトキャンパスがある。一カ月に一日、夏休みなどは数日にわたって、「あそび大学」ができる。子どもたちが「こどもの国」をつくるのだ。 決まりがある。 第一条 保護者の立…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD73CL5VD7OXIE01WM.html</guid>
-      <pubDate>Tue, 08 Dec 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>若者流出は企業風土が原因？8千人の口コミ比較、東京と広島の違いは：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD72139VD7PITB00ZM.html</link>
-      <description>若者はなぜ、東京で働きたがるのか。その理由を探ろうと、若者流出に歯止めがかからない広島県内の企業と、東京などの人気企業に寄せられた口コミを比較した。すると、働きがいなどに関するコメント内容に大きな差…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD72139VD7PITB00ZM.html</guid>
-      <pubDate>Tue, 08 Dec 2026 22:00:00 +0000</pubDate>
+      <title>進む軍事力強化、狙いは「体制維持」 兵器大型化に潜む独裁のゆがみ：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVCW2JLQVCWUHBI00NM.html</link>
+      <description>核弾頭や核爆弾とみられる物体が、金正恩（キムジョンウン）総書記の前にずらりと並んでいた。 北朝鮮の朝鮮中央通信が11月25日に配信した写真だ。兵器級核物質の生産基地などを訪れた正恩氏は、核戦力につい…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCW2JLQVCWUHBI00NM.html</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>運転講習中に眠気、目覚めるとラブホテル 15万円払った女性に何が：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD64TSPVD6UTIL00WM.html</link>
       <description>「ペーパードライバー」の人たちを対象とした車の運転講習で、受講者の30代女性の太ももを触ったとして、指導員の男（52）=埼玉県日高市=が12月、不同意わいせつ容疑で警視庁に逮捕された。男は容疑を否認…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD64TSPVD6UTIL00WM.html</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>進む軍事力強化、狙いは「体制維持」 兵器大型化に潜む独裁のゆがみ：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVCW2JLQVCWUHBI00NM.html</link>
-      <description>核弾頭や核爆弾とみられる物体が、金正恩（キムジョンウン）総書記の前にずらりと並んでいた。 北朝鮮の朝鮮中央通信が11月25日に配信した写真だ。兵器級核物質の生産基地などを訪れた正恩氏は、核戦力につい…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCW2JLQVCWUHBI00NM.html</guid>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -297,17 +290,17 @@
       <pubDate>Wed, 09 Dec 2026 02:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>「アフリカは稼げる」 ウィッグとエクステでつかむ成長大陸の美容熱：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD266NGVD2UHMC00PM.html</link>
-      <description>■【GLOBE特集】ポレポレ めぐりあってアフリカ（1）＝全8回 ナイジェリアで、ビジネスに挑戦している日本人女性がいる。 1億人以上の女性が暮らすアフリカの大国で、美容ビジネスに商機を見いだしている…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD266NGVD2UHMC00PM.html</guid>
-      <pubDate>Wed, 09 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>「記憶にない」138回、エヌビディアCEOが残す謎 米議会追及へ：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD83K65VD8UHBI01WM.html</link>
       <description>米半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）をめぐるスキャンダルで、米議会の追及が強まりそうだ。フアン氏は12月1日と3日に議会の聴取に応じ、中国人女性との不倫などは認めた一…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD83K65VD8UHBI01WM.html</guid>
+      <pubDate>Wed, 09 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「アフリカは稼げる」 ウィッグとエクステでつかむ成長大陸の美容熱：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD266NGVD2UHMC00PM.html</link>
+      <description>■【GLOBE特集】ポレポレ めぐりあってアフリカ（1）＝全8回 ナイジェリアで、ビジネスに挑戦している日本人女性がいる。 1億人以上の女性が暮らすアフリカの大国で、美容ビジネスに商機を見いだしている…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD266NGVD2UHMC00PM.html</guid>
       <pubDate>Wed, 09 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
@@ -346,32 +339,11 @@
       <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>早押しゲームの「考察」、弱る批評的態度 VIVANT現象を考える：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD82214VD8UCVL01GM.html</link>
-      <description>■芸人、映画・ドラマ時評者 大島育宙さん寄稿 4日に映画版も公開されたドラマ「VIVANT」シリーズでは、登場人物の行動の狙いや人物関係を深読みする「考察」が視聴者の間で繰り広げられ、話題です。ただ、…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD82214VD8UCVL01GM.html</guid>
-      <pubDate>Wed, 09 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>四千頭身・都築さん芸能界引退 8月に痴漢容疑で書類送検：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD92HRKVD9UCVL022M.html</link>
-      <description>お笑いトリオ「四千頭身」のメンバーで、8月に都迷惑防止条例違反（痴漢）と暴行の疑いで書類送検された都築拓紀さん（29）が、9日付で芸能界を引退した。所属事務所が発表した。 都築さんは6月下旬、都内の…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD92HRKVD9UCVL022M.html</guid>
-      <pubDate>Wed, 09 Dec 2026 08:03:30 +0000</pubDate>
-    </item>
-    <item>
       <title>イスラエル新政権、10日信任投票へ ネタニヤフ氏「あきらめない」：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD92RCLVD9UHBI013M.html</link>
       <description>イスラエル国会（定数120）のカハナ議長は9日、中道野党ヤシャルのアイゼンコット党首が率いる新政権に対する信任投票を10日午後2時（日本時間同午後9時）から行う方針を表明した。複数の地元メディアが報…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD92RCLVD9UHBI013M.html</guid>
       <pubDate>Wed, 09 Dec 2026 08:31:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>勤務時間外の連絡にルール 「つながらない権利」法律に位置づけへ：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD92T3MVD9ULFA02RM.html</link>
-      <description>勤務時間外に仕事上の連絡を拒むことができる「つながらない権利」が、法律に位置づけられることになりそうだ。労働政策審議会（厚生労働相の諮問機関）で労使が必要性でおおむね一致した。義務化するかどうかで労…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD92T3MVD9ULFA02RM.html</guid>
-      <pubDate>Wed, 09 Dec 2026 09:00:56 +0000</pubDate>
     </item>
     <item>
       <title>無限スクロール有りは利用不可 英国の子どもSNS規制、詳細を発表：朝日新聞</title>
@@ -400,6 +372,69 @@
       <description>ロシア連邦保安局（FSB）によって10月に拘束された北海道新聞の今井裕紀記者は9日、来年3月までの勾留の延長を裁判所で告げられた。だが、法廷で繰り返したのは、家族、同僚、政府と、支えてくれる人への感…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD96F59VD9UHBI01XM.html</guid>
       <pubDate>Wed, 09 Dec 2026 20:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「奇跡の一本松」心動かされ樹木医に 街の景観支える 桂天吾がゆく：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD31W5YVD3OXIE00SM.html</link>
+      <description>街路樹や公園の木々について、倒木などの危険を予防し、景観や環境の向上を支えているのが樹木医です。林隼輔さん（31）は樹木医として、1日に数十～100本の木と向き合っています。■木づちや鋼棒で腐食を判…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD31W5YVD3OXIE00SM.html</guid>
+      <pubDate>Wed, 09 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>500万件停止でもSNSやめぬ子どもたち 豪州「世界初」法の限界：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD83HGQVD8UHBI00ZM.html</link>
+      <description>16歳未満のSNS利用を制限するオーストラリアの法律が、10日で施行から1年を迎える。世界に先駆けた法律として注目されたが、SNSを使い続ける子どもが今も多いのが実態だ。政府は運営企業にさらなる対策…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD83HGQVD8UHBI00ZM.html</guid>
+      <pubDate>Wed, 09 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>何度も挑戦できる環境が育てる自信 校長が語る都立産技高専の魅力：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD92GYDVD9OXIE02KM.html</link>
+      <description>都立産業技術高専は、23区内にキャンパスを構える唯一の高専として、地元・東京や各地で活躍する専門的な技術者を育ててきた。教育や学生の特徴について、柴崎年彦校長に聞いた。 ――学校の歩みやミッションに…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD92GYDVD9OXIE02KM.html</guid>
+      <pubDate>Wed, 09 Dec 2026 22:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>15歳の娘になりすまし脱獄 ベルギー、面会時の服交換で刑務官欺く：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD92FRQVD9SFVU1JQM.html</link>
+      <description>ブリュッセルにある刑務所で6日、殺人犯の女性受刑者が脱走した。面会に訪れた長女（15）と服装を交換し、長女になりすまして逃げたという。地元メディアは「ドラマのような脱走劇だ」と伝えている。 ベルギー…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD92FRQVD9SFVU1JQM.html</guid>
+      <pubDate>Wed, 09 Dec 2026 22:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>FRBが追加利上げ 今後の動きや日本への影響は？ ポイントを解説：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD94QY0VD9UHBI00SM.html</link>
+      <description>米国の中央銀行にあたる連邦準備制度理事会（FRB）が9日、9月に続き、今年2回目となる利上げを発表した。相次いで利上げする背景は。日本への影響は。おもなポイントをまとめた。■（1）FRBは何を決めた…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD94QY0VD9UHBI00SM.html</guid>
+      <pubDate>Wed, 09 Dec 2026 22:01:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>ネタニヤフ氏が抗議呼びかけ、イスラエル新政権の信任投票前夜に集会：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD977P0VD9UHBI005M.html</link>
+      <description>イスラエルで野党が主導する新政権樹立を問う国会の信任投票を翌日に控えた9日、ネタニヤフ首相の呼びかけで、政権樹立に反対する集会が開かれた。ネタニヤフ氏は集会でのビデオ声明で「我々の戦いは始まったばか…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD977P0VD9UHBI005M.html</guid>
+      <pubDate>Wed, 09 Dec 2026 22:11:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>「正式な議題としてあがっていた」核ウラン取引 電力元幹部の証言：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD3239CVD3PTIL00MM.html</link>
+      <description>核兵器から取りだしたウランが薄められ、日本の電力会社に提供される仕組みがあった。原産国を付け替える「スワップ取引」というかたちで――。 北米取材で得られたウラン供給会社カメコの元社長らの証言を、日本…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD3239CVD3PTIL00MM.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>市場を再び国家管理 変わる北朝鮮の若者、募る不満と進まぬ経済開放：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVCW2PNYVCWUHBI00RM.html</link>
+      <description>たくさん作れば、その分だけ多く受け取れる。 金正恩（キムジョンウン）総書記が最高指導者になった直後、北朝鮮の農場で、それまでとは違う仕組みが動き始めた。大きな作業班をできるだけ家族単位に分け、国が定…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCW2PNYVCWUHBI00RM.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>大統領の指示は「どんなことをしても」 核取引の危機を救った同級生：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVCS2GR6VCSPTIL01GM.html</link>
+      <description>ロシアの核兵器を解体してウランを取りだし、電力を生みだす――。 米ロの「世紀の取引」を取材するなかで、なんどか耳にした言葉がある。 「アカデミック・ブラザーフッド（学術的な連帯）」 おもな登場人物に…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCS2GR6VCSPTIL01GM.html</guid>
+      <pubDate>Thu, 10 Dec 2026 00:01:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
