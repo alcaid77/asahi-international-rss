@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Thu, 17 Dec 2026 12:29:08 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 16:31:14 +0000</lastBuildDate>
     <item>
       <title>性的少数者とカミングアウト フィギュアの高橋成美さん「怖さある」：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASQBJ6G0DQBJUTQP00D.html</link>
@@ -59,13 +59,6 @@
       <pubDate>Mon, 30 Nov 2026 15:11:00 +0000</pubDate>
     </item>
     <item>
-      <title>「世界は再び帝国化する」ウクライナ思想家が警告する日本への脅威：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD27QYQVD2ULLI00BM.html</link>
-      <description>■ウクライナPEN会長・ボロディミル・エルモレンコさんに聞く ウクライナを代表する思想家の一人で、作家やジャーナリストらでつくるNGO「ウクライナPEN」会長のボロディミル・エルモレンコ氏が11月20…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD27QYQVD2ULLI00BM.html</guid>
-      <pubDate>Sun, 06 Dec 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>「俺が掘った金、買わないか？」記者が見たアマゾンの“水銀”の影：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD11SXWVD1DIFI00NM.html</link>
       <description>ブラジルのアマゾン川流域の先住民に、日本の水俣病に似た症状が出てきています。世界的に金（ゴールド）の価格が高騰するなか、拡大する違法採掘で使われる水銀が原因ではないか――。近年の研究論文や報道で伝えら…</description>
@@ -92,6 +85,13 @@
       <description>被爆地の声は世界でどう受け止められていたのか。米ニューヨークで11月30日～12月4日、核兵器禁止条約の再検討会議が開かれた。会議や関連行事で訴えを届けた被爆者らの活動を、現地での取材から振り返る。…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDB11XJVDBPITB00PM.html</guid>
       <pubDate>Fri, 11 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「宅配所的なもの」に感じた絶望 なぜ働く誰もがつらくなるのか：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDB0D3HVDBULLI002M.html</link>
+      <description>働けど働けど、暮らしが楽にならない。誇りも、将来への希望も見いだせない。非正規雇用など不安定な働き方も増えています。27歳の小説家・坂本湾さんが、芥川賞候補にもなったデビュー作「BOXBOXBOXB…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDB0D3HVDBULLI002M.html</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
       <title>「日本が豊かだとは思ってない」 震災で転身も苦労は「笑いのネタ」：朝日新聞</title>
@@ -234,13 +234,6 @@
       <pubDate>Wed, 16 Dec 2026 10:01:00 +0000</pubDate>
     </item>
     <item>
-      <title>英BBC、見なくても「受信料」全世帯の義務へ 「テレビ税」批判も：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDJ5GN2VDJUHBI03HM.html</link>
-      <description>英国政府は16日、公共放送BBCの収入を安定化させるため、すべての世帯から一律に金銭を徴収する方針を発表した。いまは視聴している人だけから「受信料」を受け取っているが、新制度では視聴していなくても支…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ5GN2VDJUHBI03HM.html</guid>
-      <pubDate>Wed, 16 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>イスラエル軍の砲撃が国連PKO施設着弾、4人死亡 「誤り」と説明：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDJ6Q8LVDJUHBI03NM.html</link>
       <description>イスラエル軍は16日、占領するシリア南部のゴラン高原で発射した砲弾が、誤って国連平和維持活動（PKO）の施設に着弾したと発表した。地元メディアYネットによると、着弾したのは両国の緩衝地帯にある「国連…</description>
@@ -255,6 +248,13 @@
       <pubDate>Wed, 16 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>国連トップが最後の会見 紛争、AI…「これほどの悪化、想定せず」：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDJ6W7QVDJUHBI03KM.html</link>
+      <description>年末で10年間の任期を終えて退任する国連のアントニオ・グテーレス事務総長が16日、最後の記者会見を開いた。「私の最大の過ちは、我々が直面する諸問題がこれほどまで悪化しうると当初に想定しなかったことだ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ6W7QVDJUHBI03KM.html</guid>
+      <pubDate>Wed, 16 Dec 2026 22:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>「だけじゃない。テイジン」企業コピー 社長が反対押し切りやめた訳：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDF3WDLVDFPLFA005M.html</link>
       <description>繊維大手の帝人が今秋、旭化成と繊維事業を統合して新会社を発足させた。就任以来、事業の選択と集中を進めてきた帝人の内川哲茂社長に統合会社の狙いや、有名だった企業キャッチコピーをやめた理由を聞いた。</description>
@@ -266,13 +266,6 @@
       <link>https://www.asahi.com/articles/ASVDG56T8VDGUHBI023M.html</link>
       <description>■連載(5)揺らぐ欧州の財政 日本への教訓 財源の裏付けのない大型減税策が市場のパニックを招き、英国債・ポンド・株のトリプル安を引き起こした「トラス・ショック」から4年余り。当時、いち早く警鐘を鳴らし…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDG56T8VDGUHBI023M.html</guid>
-      <pubDate>Wed, 16 Dec 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>国連トップが最後の会見 紛争、AI…「これほどの悪化、想定せず」：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDJ6W7QVDJUHBI03KM.html</link>
-      <description>年末で10年間の任期を終えて退任する国連のアントニオ・グテーレス事務総長が16日、最後の記者会見を開いた。「私の最大の過ちは、我々が直面する諸問題がこれほどまで悪化しうると当初に想定しなかったことだ…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ6W7QVDJUHBI03KM.html</guid>
       <pubDate>Wed, 16 Dec 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
@@ -318,11 +311,11 @@
       <pubDate>Thu, 17 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>煙が充満、炎迫る中で379人脱出 羽田事故「奇跡」までの10分間：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDJ36VGVDJUTIL02CM.html</link>
-      <description>2024年1月にあった日本航空（JAL）と海上保安庁の航空機同士の衝突事故で、JAL機内にいた乗客・乗員379人の脱出の詳細が明らかになった。煙が充満し、騒然とする機内から約10分で全員がどう脱出し…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ36VGVDJUTIL02CM.html</guid>
-      <pubDate>Thu, 17 Dec 2026 01:00:00 +0000</pubDate>
+      <title>陸自隊員ら逮捕、なぜ傷害容疑？ 死亡隊員への暴行の動画、警察入手：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDJ7VTNVDJUTIL003M.html</link>
+      <description>長野県松本市の山中で9月、陸上自衛隊の複数の隊員らが参加した私的な「訓練」で20代の男性3等陸尉が死亡した事件は17日、「指導役」とされる現役隊員ら5人が逮捕される事態に発展した。容疑は「傷害」。警…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ7VTNVDJUTIL003M.html</guid>
+      <pubDate>Thu, 17 Dec 2026 01:59:36 +0000</pubDate>
     </item>
     <item>
       <title>「この木なんの木♪」歌声も木も消える 日立CM、半世紀超の転機：朝日新聞</title>
@@ -358,13 +351,6 @@
       <description>英国政府は16日、公共放送BBCの「受信料」制度を見直し、視聴の有無にかかわらず、原則として全世帯から一律に負担金を徴収する新たな方針を発表した。BBCを見ない人も、なぜ負担しなければならないのか。…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ7X69VDJUHBI009M.html</guid>
       <pubDate>Thu, 17 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>愛子さま、雨の新浜鴨場で各国大使と交流 カモが勢いよく羽ばたく：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDK1CZGVDKUQIP02FM.html</link>
-      <description>天皇、皇后両陛下の長女愛子さまは17日、千葉県市川市の宮内庁新浜鴨場（かもば）で、各国の駐日大使らをもてなす外交団接遇行事に参加した。 鴨場では、訓練したアヒルを使って野生のカモを細い水路に誘い込み…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK1CZGVDKUQIP02FM.html</guid>
-      <pubDate>Thu, 17 Dec 2026 04:38:07 +0000</pubDate>
     </item>
     <item>
       <title>経済安保やウクライナ復興 ポーランド高官「日本と協力強める好機」：朝日新聞</title>
@@ -407,6 +393,13 @@
       <description>欧州連合（EU）の行政を担う欧州委員会は17日、中国発の動画投稿アプリ「TikTok（ティックトック）」に対し、デジタルサービス法（DSA）違反で過去最高となる19億1千万ユーロ（約3310億円）の…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK3GXNVDKUHBI001M.html</guid>
       <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>欧州中銀が0.25%の追加利上げ 2会合ぶり、長引く燃料高を警戒：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDK4Q1FVDKUHBI02SM.html</link>
+      <description>欧州中央銀行（ECB）は17日の理事会で、政策金利を0.25%幅引き上げることを決めた。9月以来、2会合ぶりの追加利上げに踏み切ることになる。中東情勢の混乱でエネルギー価格の高騰が長引いており、利上…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK4Q1FVDKUHBI02SM.html</guid>
+      <pubDate>Thu, 17 Dec 2026 14:24:04 +0000</pubDate>
     </item>
   </channel>
 </rss>
