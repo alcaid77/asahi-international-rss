@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:29:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:23:19 +0000</lastBuildDate>
     <item>
       <title>自由党と国民民主党が合流へ 小沢氏と玉木氏が大筋合意：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASM1Q5QBRM1QUTFK016.html</link>
@@ -59,11 +59,11 @@
       <pubDate>Wed, 02 Dec 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>改姓の「痛み」はなぜ語りにくいのか 「喪失感」と「違和感」の正体：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD11TF7VD1ULLI00MM.html</link>
-      <description>結婚して姓が変わることに、違和感や喪失感を抱く人がいます。しかし、そうした思いは、これまであまり表立って語られてこないままでした。なぜ改姓をめぐる「痛み」は、社会の問題として語られにくいのでしょうか…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD11TF7VD1ULLI00MM.html</guid>
-      <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+      <title>「世界は再び帝国化する」ウクライナ思想家が警告する日本への脅威：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD27QYQVD2ULLI00BM.html</link>
+      <description>■ウクライナPEN会長・ボロディミル・エルモレンコさんに聞く ウクライナを代表する思想家の一人で、作家やジャーナリストらでつくるNGO「ウクライナPEN」会長のボロディミル・エルモレンコ氏が11月20…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD27QYQVD2ULLI00BM.html</guid>
+      <pubDate>Sun, 06 Dec 2026 04:00:00 +0000</pubDate>
     </item>
     <item>
       <title>「俺が掘った金、買わないか？」記者が見たアマゾンの“水銀”の影：朝日新聞</title>
@@ -178,17 +178,17 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>「この木なんの木♪」歌声も木も消える 日立CM、半世紀超の転機：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDJ0DLVVDJULFA01LM.html</link>
-      <description>この木なんの木、気になる木――。半世紀以上にわたり親しまれてきた日立製作所の企業CMから、おなじみの歌声が消える。日立は17日、CMソング「日立の樹（き）」を21年ぶりにアレンジした新たなCMを発表…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ0DLVVDJULFA01LM.html</guid>
-      <pubDate>Thu, 17 Dec 2026 02:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>K-POP風アイドルがトルコで大人気 「わいせつ」批判で波紋：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDC3VKPVDCUHBI02CM.html</link>
       <description>銀色や水色のきらびやかな衣装をまとった6人の女性がステージに現れると、大歓声が沸き起こった。夏の熱気が残る8月末、エーゲ海沿岸のトルコ第3の都市イズミルでのコンサートだ。 新曲「ダハ・イイ」（より良…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDC3VKPVDCUHBI02CM.html</guid>
+      <pubDate>Thu, 17 Dec 2026 02:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「この木なんの木♪」歌声も木も消える 日立CM、半世紀超の転機：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDJ0DLVVDJULFA01LM.html</link>
+      <description>この木なんの木、気になる木――。半世紀以上にわたり親しまれてきた日立製作所の企業CMから、おなじみの歌声が消える。日立は17日、CMソング「日立の樹（き）」を21年ぶりにアレンジした新たなCMを発表…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ0DLVVDJULFA01LM.html</guid>
       <pubDate>Thu, 17 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
@@ -213,13 +213,6 @@
       <pubDate>Thu, 17 Dec 2026 14:24:04 +0000</pubDate>
     </item>
     <item>
-      <title>スマホのデータ提出拒否、起訴を一律取り消しへ 検察が方針固める：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDK4HP3VDKUTIL038M.html</link>
-      <description>容疑者にスマートフォンなどの電子データの提出を命じる刑事手続きをめぐり、検察当局は命令を拒んだとして起訴したケースについて、起訴を一律に取り消す方針を固めた。容疑者にスマホのロック解除をさせ、捜査機…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK4HP3VDKUTIL038M.html</guid>
-      <pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>ドイツ3割増、イタリア2割増 欧州でも膨らむ防衛費 反発する若者：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDK3CCMVDKUHBI02GM.html</link>
       <description>日本政府は18日に予定する安全保障関連3文書の改定で、2027年度から5年間の防衛費を66.3兆円とする。現行計画では、27年度までの5年間の防衛費を43兆円としており、約1.5倍に膨らむ。背景には…</description>
@@ -227,18 +220,25 @@
       <pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>スマホのデータ提出拒否、起訴を一律取り消しへ 検察が方針固める：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDK4HP3VDKUTIL038M.html</link>
+      <description>容疑者にスマートフォンなどの電子データの提出を命じる刑事手続きをめぐり、検察当局は命令を拒んだとして起訴したケースについて、起訴を一律に取り消す方針を固めた。容疑者にスマホのロック解除をさせ、捜査機…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK4HP3VDKUTIL038M.html</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>休めない教員、校長は「覚悟しているはず」 給食や掃除で消える休憩：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDG2D0NVDGPLXB007M.html</link>
+      <description>公立学校の教員が、労働基準法で定められた「休憩時間」を取れていない――。そんな実態が、各地の地方議会で明らかになりつつある。ただ、現場の教員には打つ手がなく、国に改善に向けた議論を主導するよう求める…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDG2D0NVDGPLXB007M.html</guid>
+      <pubDate>Thu, 17 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>英首相、貴族院廃止の方針表明 実現にはハードルも、王室は懸念示唆：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDL0FN7VDLUHBI001M.html</link>
       <description>英国のバーナム首相は17日、今後10年の政府方針をまとめた計画を発表した。地域の声を反映させる改革の一環として、約800人の終身任命の議員らからなる貴族院（上院）を廃止し、公選制の議院に置き換える方…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL0FN7VDLUHBI001M.html</guid>
       <pubDate>Fri, 18 Dec 2026 02:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>「薬屋のひとりごと」アニメに映画に実写化も 老若男女になぜ受ける：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDJ2R23VDJUCVL010M.html</link>
-      <description>原作がシリーズ累計5700万部、テレビアニメ第3期が日本テレビ系で放送中の人気作「薬屋のひとりごと」が、初の劇場版となり全国公開中だ。幅広い世代に愛される理由と映画の見どころを、アニメ開始時から携わ…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ2R23VDJUCVL010M.html</guid>
-      <pubDate>Fri, 18 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
       <title>天皇ご一家の新たな愛犬「海鈴」、写真を公開 天皇陛下が撮影：朝日新聞</title>
@@ -255,13 +255,6 @@
       <pubDate>Fri, 18 Dec 2026 03:48:11 +0000</pubDate>
     </item>
     <item>
-      <title>（書評）『それでも闘うニューヨーク 富豪と庶民、トランプとマムダニの街』 佐久間裕美子〈著〉：朝日新聞</title>
-      <link>https://www.asahi.com/articles/DA3S16610633.html</link>
-      <description>■都市に内在する魅力の映し鏡 二〇二五年のニューヨーク（ＮＹ）市長選でゾーラン・マムダニ氏が当選したことは、その年に始まった第二次トランプ政権の横暴を憂いていた市民にとって、大きな希望となった。その…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/DA3S16610633.html</guid>
-      <pubDate>Fri, 18 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>メダカ盗まれ続け朝4時から張り込み 位置情報で目星、現れた人物は：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDL235HVDLPIHB00LM.html</link>
       <description>メダカの世界は奥が深い。ファンが多く、珍しい品種は高値で取引される。たびたび盗難事件も起きる。 愛好家の一人、兵庫県尼崎市の男性会社員（49）はこの1年、被害に悩まされてきた。 男性が自宅でメダカを…</description>
@@ -269,11 +262,11 @@
       <pubDate>Fri, 18 Dec 2026 20:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>（書評）『ロベール・クートラスをめぐる断章群』 堀江敏幸〈著〉：朝日新聞</title>
-      <link>https://www.asahi.com/articles/DA3S16610586.html</link>
-      <description>■豊かな混沌が生む不可思議な札 その画家の名を知ったのは、十年ほど前のことだ。小さなカードの銘々に、顔のある太陽や髑髏（どくろ）、猫や植物が独特の筆致で描かれている。なぜ彼の絵に惹（ひ）かれたのか、…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/DA3S16610586.html</guid>
-      <pubDate>Fri, 18 Dec 2026 20:00:00 +0000</pubDate>
+      <title>2026速報 M-1の歴代王者一覧と過去の優勝者・決勝結果：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDK0Q0CVDKULLI008M.html</link>
+      <description>漫才日本一を決める「M-1グランプリ2026」の決勝戦が、20日午後6時半からABCテレビ・テレビ朝日系で生放送されます。22回目となる今年は、史上最多となる1万2663組がエントリー。準決勝を勝ち…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK0Q0CVDKULLI008M.html</guid>
+      <pubDate>Fri, 18 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
       <title>NY市中のありがたき避難場所？ 邪魔なやっかいもの？ 特派員メモ：朝日新聞</title>
@@ -353,24 +346,17 @@
       <pubDate>Sat, 19 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>改革派知事・浅野史郎さんの今 白血病発症、娘は重い障害、考える命：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD832FRVD8UNHB001M.html</link>
-      <description>1990年代に全国各地に誕生した「改革派知事」の旗手として知られる浅野史郎さん（78）。厚生省（現・厚生労働省）のキャリア官僚として障害福祉行政に携わった後、徹底した情報公開などを掲げて1993年か…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD832FRVD8UNHB001M.html</guid>
-      <pubDate>Sat, 19 Dec 2026 01:00:00 +0000</pubDate>
+      <title>トランプ政権で苦境の地球科学 「科学なんて」が奪う、未来の可能性：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDJ7S44VDJUHBI00PM.html</link>
+      <description>米国で第2次トランプ政権が始まってから、来年1月で2年。予算削減などで特に「攻撃の的」になっているのが、気候や海洋、宇宙の構造や状態について研究する地球・宇宙科学分野だ。この分野の研究者でつくる米地…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ7S44VDJUHBI00PM.html</guid>
+      <pubDate>Sat, 19 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
       <title>東大病院の脳死肺移植、臓器搬送で保存液入れ忘れ 患者経過に影響か：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDK3FW8VDKUTFL037M.html</link>
       <description>東京大学病院（東京都文京区）が2025年度に実施した脳死肺移植で、臓器提供者（ドナー）から摘出した肺を運ぶ際、搬送用の袋に保存液を入れ忘れた事例があった。移植を受けた患者は一時、重篤な状態になったが…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK3FW8VDKUTFL037M.html</guid>
-      <pubDate>Sat, 19 Dec 2026 02:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>トランプ政権で苦境の地球科学 「科学なんて」が奪う、未来の可能性：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDJ7S44VDJUHBI00PM.html</link>
-      <description>米国で第2次トランプ政権が始まってから、来年1月で2年。予算削減などで特に「攻撃の的」になっているのが、気候や海洋、宇宙の構造や状態について研究する地球・宇宙科学分野だ。この分野の研究者でつくる米地…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ7S44VDJUHBI00PM.html</guid>
       <pubDate>Sat, 19 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
@@ -428,6 +414,20 @@
       <description>米誌ニューズウィークは17日、正当な対価を支払うことなく無断で自社の記事を複製し、AI（人工知能）の学習などに利用したとして、米オープンAIを著作権侵害で提訴した。ロイター通信によると、AIの学習を…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDM151BVDMUHBI017M.html</guid>
       <pubDate>Sat, 19 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>セクハラ裁判が変えた「社会通念」 私たちにも、できるんじゃない？：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDH1TQWVDHUCVL06QM.html</link>
+      <description>■Re:Ron連載「永遠の生徒 山内マリコ」第20回【エッセー編】最終回 晴野まゆみさんは、映画『ファーストボイス』の着想源となった日本初のセクシュアルハラスメント裁判の、原告その人である。1989（…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH1TQWVDHUCVL06QM.html</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>貿易赤字に不満、在韓米軍の撤退示唆 トランプ氏、米朝対話なお意欲：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDM2QQ5VDMUHBI018M.html</link>
+      <description>トランプ米大統領は18日、韓国の李在明（イジェミョン）大統領とフロリダ州の私邸で会談し、米国の韓国に対する貿易赤字や在韓米軍の駐留経費負担に不満を示した。「合意できなければ撤退せざるを得ない」と述べ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDM2QQ5VDMUHBI018M.html</guid>
+      <pubDate>Sat, 19 Dec 2026 08:45:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
