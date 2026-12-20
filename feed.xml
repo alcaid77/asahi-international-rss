@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:22:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 16:44:51 +0000</lastBuildDate>
     <item>
       <title>【参加募集】新しい学習指導要領を授業にどう生かす？ 田村学さんと考える「深い学び」のつくり方 | 朝日新聞社 先生コネクト</title>
       <link>https://www.asahi.com/sensei-connect/articles/16978499</link>
@@ -52,6 +52,13 @@
       <pubDate>Mon, 30 Nov 2026 15:11:00 +0000</pubDate>
     </item>
     <item>
+      <title>改姓の「痛み」はなぜ語りにくいのか 「喪失感」と「違和感」の正体：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD11TF7VD1ULLI00MM.html</link>
+      <description>結婚して姓が変わることに、違和感や喪失感を抱く人がいます。しかし、そうした思いは、これまであまり表立って語られてこないままでした。なぜ改姓をめぐる「痛み」は、社会の問題として語られにくいのでしょうか…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD11TF7VD1ULLI00MM.html</guid>
+      <pubDate>Sat, 05 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>「俺が掘った金、買わないか？」記者が見たアマゾンの“水銀”の影：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD11SXWVD1DIFI00NM.html</link>
       <description>ブラジルのアマゾン川流域の先住民に、日本の水俣病に似た症状が出てきています。世界的に金（ゴールド）の価格が高騰するなか、拡大する違法採掘で使われる水銀が原因ではないか――。近年の研究論文や報道で伝えら…</description>
@@ -71,13 +78,6 @@
       <description>被爆地の声は世界でどう受け止められていたのか。米ニューヨークで11月30日～12月4日、核兵器禁止条約の再検討会議が開かれた。会議や関連行事で訴えを届けた被爆者らの活動を、現地での取材から振り返る。…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDB11XJVDBPITB00PM.html</guid>
       <pubDate>Fri, 11 Dec 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>「宅配所的なもの」に感じた絶望 なぜ働く誰もがつらくなるのか：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDB0D3HVDBULLI002M.html</link>
-      <description>働けど働けど、暮らしが楽にならない。誇りも、将来への希望も見いだせない。非正規雇用など不安定な働き方も増えています。27歳の小説家・坂本湾さんが、芥川賞候補にもなったデビュー作「BOXBOXBOXB…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDB0D3HVDBULLI002M.html</guid>
-      <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
       <title>「日本が豊かだとは思ってない」 震災で転身も苦労は「笑いのネタ」：朝日新聞</title>
@@ -157,6 +157,13 @@
       <pubDate>Fri, 18 Dec 2026 03:05:05 +0000</pubDate>
     </item>
     <item>
+      <title>2026速報 M-1の歴代王者一覧と過去の優勝者・決勝結果：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDK0Q0CVDKULLI008M.html</link>
+      <description>漫才日本一を決める「M-1グランプリ2026」の決勝戦は、20日午後6時半からABCテレビ・テレビ朝日系で生放送されました。22回目となる今年は、史上最多となる1万2663組がエントリー。準決勝を勝…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK0Q0CVDKULLI008M.html</guid>
+      <pubDate>Fri, 18 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>新たな国連トップ、年内の選出断念か 「代行」調整する異常事態：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDL71RPVDLUHBI004M.html</link>
       <description>国連のグテーレス事務総長の任期満了が年末に迫るなか、国連安全保障理事会が年内の後任選出を断念し、臨時の代行職を置く方向で調整していることが18日わかった。早ければ週明けにも安保理で結論を出す。 安保…</description>
@@ -185,17 +192,17 @@
       <pubDate>Fri, 18 Dec 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>海外首脳のメイク代事情は マクロン氏は450万円、公費どこまで?：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDL0QF1VDLUHBI01BM.html</link>
-      <description>高市早苗首相が、政治資金で「メイクアップ費用」として121万円を支払ったことが話題を呼んだ。海外首脳のメイク代は、どう負担されているのだろう。公費を使うなどして物議を醸した例を通じて、事情を探った。…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL0QF1VDLUHBI01BM.html</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>核なき世界は遠のくのか 核禁条約会議で見えた「分断」と対話への道：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDH3C8LVDHUPQJ004M.html</link>
       <description>■記者解説 ニューヨーク支局・田中恭太、広島総局・木野村隆宏 「宣言案の採択が会議の意向と理解して良いでしょうか」 米ニューヨークの国連本部で開かれた核兵器禁止条約の再検討会議は4日、南アフリカのマボ…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH3C8LVDHUPQJ004M.html</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>海外首脳のメイク代事情は マクロン氏は450万円、公費どこまで?：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDL0QF1VDLUHBI01BM.html</link>
+      <description>高市早苗首相が、政治資金で「メイクアップ費用」として121万円を支払ったことが話題を呼んだ。海外首脳のメイク代は、どう負担されているのだろう。公費を使うなどして物議を醸した例を通じて、事情を探った。…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL0QF1VDLUHBI01BM.html</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -311,25 +318,18 @@
       <pubDate>Sat, 19 Dec 2026 23:30:00 +0000</pubDate>
     </item>
     <item>
+      <title>17歳で将棋と別れた伝説の三段 34年後の小児科医が追う盤上の夢：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDL2TZHVDLUCVL00YM.html</link>
+      <description>あなたには遠い日に残したままの大切なものはないだろうか。叶（かな）えたかった夢、共に夢を追い求めた仲間、夢を手にするために戦った場所。 兵庫県三田市の小児科医・立石径（51）は、かつて棋士養成機関「…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL2TZHVDLUCVL00YM.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>侵略者讃える米国の「おべっか外交」 ニューヨーク・タイムズコラム：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDJ1GQDVDJUHBI029M.html</link>
       <description>■トーマス・フリードマン 外交政策の歴史において、米国は時として、より大きな悪に対抗するため、より小さな悪の側についたことがある。例えば、ヒトラー率いるドイツに対抗するため、スターリン率いるソ連と手を…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ1GQDVDJUHBI029M.html</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>「人生は旅、死んでも旅」太陽の船、復元を率いる吉村作治さんの思い：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDH3Q4LVDHUHBI008M.html</link>
-      <description>古代エジプトのクフ王のものとされる2隻の「太陽の船」のうち、2隻目の復元作業が最終段階となる船体の組み立てに入った。1987年に船の存在を確認し、日本側の統括者として復元を率いてきた東日本国際大学総…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH3Q4LVDHUHBI008M.html</guid>
-      <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>「中学校から部活がなくなった」神戸 教員や生徒の日常どう変わった：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDK3RSHVDKUTIL02CM.html</link>
-      <description>12月の平日の放課後。神戸市立中学校で3年生の担任をしている30代の男性教諭は、生徒の進路相談を受けた後、2学期の成績を付けるため、記録の整理に取りかかっていた。 気づくと、時計の針は午後6時前に。…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK3RSHVDKUTIL02CM.html</guid>
-      <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
       <title>4600年前の「太陽の船」復元、最終段階へ 日本に託された難事業：朝日新聞</title>
@@ -339,10 +339,24 @@
       <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>「人生は旅、死んでも旅」太陽の船、復元を率いる吉村作治さんの思い：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDH3Q4LVDHUHBI008M.html</link>
+      <description>古代エジプトのクフ王のものとされる2隻の「太陽の船」のうち、2隻目の復元作業が最終段階となる船体の組み立てに入った。1987年に船の存在を確認し、日本側の統括者として復元を率いてきた東日本国際大学総…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH3Q4LVDHUHBI008M.html</guid>
+      <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>大エジプト博物館館長「体験を提供するミュージアム、世界的拠点に」：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDJ2Q04VDJUHBI017M.html</link>
       <description>単一文明を扱う博物館としては世界最大規模となる、エジプトのカイロ郊外にある大エジプト博物館（GEM）の全面開館から1年が経った。来日したアフマド・ゴネイム館長が朝日新聞のインタビューに応じ、手応えや…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ2Q04VDJUHBI017M.html</guid>
+      <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「中学校から部活がなくなった」神戸 教員や生徒の日常どう変わった：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDK3RSHVDKUTIL02CM.html</link>
+      <description>12月の平日の放課後。神戸市立中学校で3年生の担任をしている30代の男性教諭は、生徒の進路相談を受けた後、2学期の成績を付けるため、記録の整理に取りかかっていた。 気づくと、時計の針は午後6時前に。…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK3RSHVDKUTIL02CM.html</guid>
       <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
@@ -393,6 +407,13 @@
       <description>70年前の12月18日、国連総会で日本の加盟が全会一致で認められた。傍聴席にいた留学中の明石康さんは、日本国憲法と国連憲章の理念の共通性を説いた重光葵（まもる）外相の演説に感銘を受けた。翌年、初の日…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL3CLHVDLUSPT005M.html</guid>
       <pubDate>Sun, 20 Dec 2026 10:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>海外視察でゴルフした2議員に辞職勧告決議案提出へ 福岡県議会：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDN3VDVVDNTIPE007M.html</link>
+      <description>福岡県議会の海外視察中にゴルフをするなどの不適切行為があったとして、松尾統章議員と秋田章二議員に対する辞職勧告決議案を吉松源昭議員が提出することが21日、わかった。受理されれば12月定例会閉会日の2…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDN3VDVVDNTIPE007M.html</guid>
+      <pubDate>Sun, 20 Dec 2026 12:03:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
