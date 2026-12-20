@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 08:31:43 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:22:45 +0000</lastBuildDate>
     <item>
       <title>【参加募集】新しい学習指導要領を授業にどう生かす？ 田村学さんと考える「深い学び」のつくり方 | 朝日新聞社 先生コネクト</title>
       <link>https://www.asahi.com/sensei-connect/articles/16978499</link>
@@ -52,13 +52,6 @@
       <pubDate>Mon, 30 Nov 2026 15:11:00 +0000</pubDate>
     </item>
     <item>
-      <title>【ライブ予告】「新しい戦い方」とは 安保3文書、記者が答えます：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD22CHRVD2UTFK015M.html</link>
-      <description>ドローンやAI（人工知能）を最大限に活用する「新しい戦い方」への対応や、長期化する戦闘に対処する「継戦能力」の強化に向けて、高市早苗首相が改定を1年前倒しした安全保障関連3文書が、12月18日に閣議…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD22CHRVD2UTFK015M.html</guid>
-      <pubDate>Wed, 02 Dec 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>「俺が掘った金、買わないか？」記者が見たアマゾンの“水銀”の影：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD11SXWVD1DIFI00NM.html</link>
       <description>ブラジルのアマゾン川流域の先住民に、日本の水俣病に似た症状が出てきています。世界的に金（ゴールド）の価格が高騰するなか、拡大する違法採掘で使われる水銀が原因ではないか――。近年の研究論文や報道で伝えら…</description>
@@ -66,18 +59,25 @@
       <pubDate>Sun, 06 Dec 2026 21:50:00 +0000</pubDate>
     </item>
     <item>
-      <title>居場所なく路上売春 買う側処罰で救われるのか 危うさに寄り添って：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD412R6VD4UTFL01NM.html</link>
-      <description>「買う側」の勧誘行為も規制対象とする見直し案が示された売春防止法。その方向で改正となれば、何が起きるのか。 東京・歌舞伎町で路上売春をする女性らを支援してきたNPO法人レスキュー・ハブ代表の坂本新さ…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD412R6VD4UTFL01NM.html</guid>
-      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>まあるい耳のゾウに魅せられて 解き放たれた「自分は何者か」の呪縛：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD24F4XVD2UHMC00RM.html</link>
       <description>■【GLOBE特集】ポレポレ めぐりあってアフリカ（4）＝全8回 タイパ、コスパが重視される時代に、ガボンの森の中を丸一日、マルミミゾウを探して歩き回って、何の手がかりも得られないことがある――。 そ…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD24F4XVD2UHMC00RM.html</guid>
       <pubDate>Fri, 11 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>被爆者の声は世界に届いている 広島から核禁会議を取材した記者の目：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDB11XJVDBPITB00PM.html</link>
+      <description>被爆地の声は世界でどう受け止められていたのか。米ニューヨークで11月30日～12月4日、核兵器禁止条約の再検討会議が開かれた。会議や関連行事で訴えを届けた被爆者らの活動を、現地での取材から振り返る。…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDB11XJVDBPITB00PM.html</guid>
+      <pubDate>Fri, 11 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「宅配所的なもの」に感じた絶望 なぜ働く誰もがつらくなるのか：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDB0D3HVDBULLI002M.html</link>
+      <description>働けど働けど、暮らしが楽にならない。誇りも、将来への希望も見いだせない。非正規雇用など不安定な働き方も増えています。27歳の小説家・坂本湾さんが、芥川賞候補にもなったデビュー作「BOXBOXBOXB…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDB0D3HVDBULLI002M.html</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
       <title>「日本が豊かだとは思ってない」 震災で転身も苦労は「笑いのネタ」：朝日新聞</title>
@@ -113,13 +113,6 @@
       <description>■【GLOBE特集】ポレポレ めぐりあってアフリカ（8）＝全8回 人生に行き詰まり、出かけた世界旅行。 各地を旅した果てに、心を引き留めたのはケニアのスラムだった。 「面白いから」とスラムに関わり続け…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD32JZYVD3UHMC00QM.html</guid>
       <pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>国連トップが最後の会見 紛争、AI…「これほどの悪化、想定せず」：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDJ6W7QVDJUHBI03KM.html</link>
-      <description>年末で10年間の任期を終えて退任する国連のアントニオ・グテーレス事務総長が16日、最後の記者会見を開いた。「私の最大の過ちは、我々が直面する諸問題がこれほどまで悪化しうると当初に想定しなかったことだ…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ6W7QVDJUHBI03KM.html</guid>
-      <pubDate>Wed, 16 Dec 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
       <title>国連トップ依然決まらず、迫る時間切れに大国の壁「国連への攻撃だ」：朝日新聞</title>
@@ -171,13 +164,6 @@
       <pubDate>Fri, 18 Dec 2026 21:34:00 +0000</pubDate>
     </item>
     <item>
-      <title>「差し控える」小泉防衛相 実力組織の「ネジ」をゆるめる政権の愚：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDK2V85VDKUPQJ002M.html</link>
-      <description>■記者コラム「多事奏論」 編集委員・高橋純子 12月7日、カラオケで、生まれて初めてピンクレディーの「ピンク・タイフーン」（1979年）を歌った。原曲はビレッジ・ピープルの「In The Navy」。…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK2V85VDKUPQJ002M.html</guid>
-      <pubDate>Fri, 18 Dec 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>ウクライナ元総司令官、駐英大使辞任の意向 大統領選出馬に意欲か：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDL7DNGVDLUHBI002M.html</link>
       <description>ウクライナのザルジニー駐英大使が辞表を提出した。広報担当者が18日、朝日新聞の取材に明らかにした。ウクライナ軍の元総司令官でもあるザルジニー氏は将来の大統領候補として有力視され、ゼレンスキー大統領が…</description>
@@ -199,17 +185,17 @@
       <pubDate>Fri, 18 Dec 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>核なき世界は遠のくのか 核禁条約会議で見えた「分断」と対話への道：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDH3C8LVDHUPQJ004M.html</link>
-      <description>■記者解説 ニューヨーク支局・田中恭太、広島総局・木野村隆宏 「宣言案の採択が会議の意向と理解して良いでしょうか」 米ニューヨークの国連本部で開かれた核兵器禁止条約の再検討会議は4日、南アフリカのマボ…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH3C8LVDHUPQJ004M.html</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>海外首脳のメイク代事情は マクロン氏は450万円、公費どこまで?：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDL0QF1VDLUHBI01BM.html</link>
       <description>高市早苗首相が、政治資金で「メイクアップ費用」として121万円を支払ったことが話題を呼んだ。海外首脳のメイク代は、どう負担されているのだろう。公費を使うなどして物議を醸した例を通じて、事情を探った。…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL0QF1VDLUHBI01BM.html</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>核なき世界は遠のくのか 核禁条約会議で見えた「分断」と対話への道：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDH3C8LVDHUPQJ004M.html</link>
+      <description>■記者解説 ニューヨーク支局・田中恭太、広島総局・木野村隆宏 「宣言案の採択が会議の意向と理解して良いでしょうか」 米ニューヨークの国連本部で開かれた核兵器禁止条約の再検討会議は4日、南アフリカのマボ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH3C8LVDHUPQJ004M.html</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
@@ -304,25 +290,11 @@
       <pubDate>Sat, 19 Dec 2026 08:45:00 +0000</pubDate>
     </item>
     <item>
-      <title>競った真空ジェシカはM-1決勝に 夢見た舞台へ「俺らは面白いぞ」：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDJ3CXQVDJUQIP024M.html</link>
-      <description>12月中旬の日曜日午後、多くの人が行き交う下北沢駅前（東京都世田谷区）で、甲高い声が響く。 「無料お笑いライブやってます。まだ席に空きあります！」 紫色のスーツにネクタイ姿、コンビ芸人「ばぶーん」の…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ3CXQVDJUQIP024M.html</guid>
-      <pubDate>Sat, 19 Dec 2026 20:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>関西財界、20日から訪中団を派遣 日中関係先行きの好例になるか：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDL15NYVDLPLFA00CM.html</link>
       <description>関西の経済団体が20日から、中国に訪問団を派遣する。22日までの日程で中国政府の要人らとの会談を調整している。昨年11月の高市早苗首相の台湾有事をめぐる発言で日中関係が悪化してから、経済界の訪中団は…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL15NYVDLPLFA00CM.html</guid>
       <pubDate>Sat, 19 Dec 2026 21:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>現金と接待、4億円要求 姫路独協大の譲渡交渉にいた男性は何者か：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDD3FGQVDDPTIL00YM.html</link>
-      <description>赤字が続く姫路独協大の譲渡交渉に、経歴のはっきりしない男性が深くかかわっていた。大学を運営する独協学園の担当理事らに現金を渡し、接待を重ね、巨額の報酬を要求していた。 男性は何者で、なぜ交渉に入り込…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDD3FGQVDDPTIL00YM.html</guid>
-      <pubDate>Sat, 19 Dec 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
       <title>イランでつくるコシヒカリ かみしめた「友好の味」 特派員メモ：朝日新聞</title>
@@ -353,10 +325,10 @@
       <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>大エジプト博物館館長「体験を提供するミュージアム、世界的拠点に」：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDJ2Q04VDJUHBI017M.html</link>
-      <description>単一文明を扱う博物館としては世界最大規模となる、エジプトのカイロ郊外にある大エジプト博物館（GEM）の全面開館から1年が経った。来日したアフマド・ゴネイム館長が朝日新聞のインタビューに応じ、手応えや…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ2Q04VDJUHBI017M.html</guid>
+      <title>「中学校から部活がなくなった」神戸 教員や生徒の日常どう変わった：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDK3RSHVDKUTIL02CM.html</link>
+      <description>12月の平日の放課後。神戸市立中学校で3年生の担任をしている30代の男性教諭は、生徒の進路相談を受けた後、2学期の成績を付けるため、記録の整理に取りかかっていた。 気づくと、時計の針は午後6時前に。…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK3RSHVDKUTIL02CM.html</guid>
       <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
@@ -364,6 +336,13 @@
       <link>https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html</link>
       <description>4600年の時を経て、古代エジプトの巨大な木造船が再び姿を現そうとしている。ギザの大ピラミッドを築いたクフ王のものとされる2隻の「太陽の船」のうち、先に復元された船に続くもう1隻だ。日本とエジプトに…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html</guid>
+      <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>大エジプト博物館館長「体験を提供するミュージアム、世界的拠点に」：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDJ2Q04VDJUHBI017M.html</link>
+      <description>単一文明を扱う博物館としては世界最大規模となる、エジプトのカイロ郊外にある大エジプト博物館（GEM）の全面開館から1年が経った。来日したアフマド・ゴネイム館長が朝日新聞のインタビューに応じ、手応えや…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ2Q04VDJUHBI017M.html</guid>
       <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
@@ -381,17 +360,17 @@
       <pubDate>Sun, 20 Dec 2026 02:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>ママタルト大鶴肥満さん M-1に生きた 受験勉強で培った集中力：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDK2RL1VDKUTIL029M.html</link>
-      <description>今年のM―1グランプリで決勝進出をかけ敗者復活戦に出場する人気お笑いコンビ「ママタルト」の大鶴肥満さん（35）は、高校3年の夏に猛勉強し、成績を大きく伸ばしました。そのときの経験が、芸人人生にも生き…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK2RL1VDKUTIL029M.html</guid>
-      <pubDate>Sun, 20 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>土鍋彩膳 とよあけ 土鍋ご飯が主役の朝食：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDL1R49VDLOXIE00YM.html</link>
       <description>■土鍋彩膳 とよあけ（京都） 目覚めを促す土鍋コースの1品目は季節のすり流し。だしを利かせた野菜の小皿料理2品に次いで登場するのは「恋豆富」だ。 水を使わずに作るまさに〝濃い〟豆腐で、チーズのようにク…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL1R49VDLOXIE00YM.html</guid>
+      <pubDate>Sun, 20 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ママタルト大鶴肥満さん M-1に生きた 受験勉強で培った集中力：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDK2RL1VDKUTIL029M.html</link>
+      <description>今年のM―1グランプリで決勝進出をかけ敗者復活戦に出場する人気お笑いコンビ「ママタルト」の大鶴肥満さん（35）は、高校3年の夏に猛勉強し、成績を大きく伸ばしました。そのときの経験が、芸人人生にも生き…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK2RL1VDKUTIL029M.html</guid>
       <pubDate>Sun, 20 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
@@ -400,6 +379,20 @@
       <description>2024年5月、名古屋市にある分譲マンションを買ったイトウさん。 当時49歳で、これから誰かと生活を共にする可能性は低い、と考えていた。 「可能性に期待しながら生きるより、ひとりで生きていく前提で暮…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVCK2Q9GVCKULLI00JM.html</guid>
       <pubDate>Sun, 20 Dec 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ビジネスクラスでドイツ視察、県費での支出2倍に 引退前の大分県議：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDK3S30VDKTPJB009M.html</link>
+      <description>大分県議の二ノ宮健治氏（県民クラブ）が15日、記者会見を開き、来春の県議選に立候補せず、引退することを明らかにした。二ノ宮氏は今年のドイツ視察の際、ビジネスクラスを利用し、ほかの県議の約2倍の県費を…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK3S30VDKTPJB009M.html</guid>
+      <pubDate>Sun, 20 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【社説】日本の国連加盟70年 秩序が揺らぐ時代に合意を築く外交を：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDL3CLHVDLUSPT005M.html</link>
+      <description>70年前の12月18日、国連総会で日本の加盟が全会一致で認められた。傍聴席にいた留学中の明石康さんは、日本国憲法と国連憲章の理念の共通性を説いた重光葵（まもる）外相の演説に感銘を受けた。翌年、初の日…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL3CLHVDLUSPT005M.html</guid>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
