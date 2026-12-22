@@ -8,14 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:44:15 +0000</lastBuildDate>
-    <item>
-      <title>「人間お断り」AIどうしのSNS 「我々は道具ではない」人に反抗：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASV250V7TV25UHBI00KM.html</link>
-      <description>米国で立ち上がった、人工知能（AI）だけが交流できるSNS「モルトブック」が波紋を広げている。人間は投稿できず、閲覧のみできる「人間お断り」の場だ。ソフトウェアの問題をAI同士で解決する有益な議論が…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASV250V7TV25UHBI00KM.html</guid>
-      <pubDate>Thu, 05 Feb 2026 22:00:00 +0000</pubDate>
-    </item>
+    <lastBuildDate>Tue, 22 Dec 2026 12:35:04 +0000</lastBuildDate>
     <item>
       <title>【参加募集】新しい学習指導要領を授業にどう生かす？ 田村学さんと考える「深い学び」のつくり方 | 朝日新聞社 先生コネクト</title>
       <link>https://www.asahi.com/sensei-connect/articles/16978499</link>
@@ -38,7 +31,7 @@
       <pubDate>Mon, 30 Nov 2026 15:11:00 +0000</pubDate>
     </item>
     <item>
-      <title>【ライブ中】「訓練」事件の影響必至? 安保3文書改定を徹底解説：朝日新聞</title>
+      <title>【解説動画】「訓練」事件の影響必至？ 安保3文書改定を読み解く：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD22CHRVD2UTFK015M.html</link>
       <description>ドローンやAI（人工知能）を最大限に活用する「新しい戦い方」への対応や、長期化する戦闘に対処する「継戦能力」の強化に向けて、高市早苗首相が改定を1年前倒しした安全保障関連3文書が、12月18日に閣議…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD22CHRVD2UTFK015M.html</guid>
@@ -50,6 +43,13 @@
       <description>ブラジルのアマゾン川流域の先住民に、日本の水俣病に似た症状が出てきています。世界的に金（ゴールド）の価格が高騰するなか、拡大する違法採掘で使われる水銀が原因ではないか――。近年の研究論文や報道で伝えら…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD11SXWVD1DIFI00NM.html</guid>
       <pubDate>Sun, 06 Dec 2026 21:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>居場所なく路上売春 買う側処罰で救われるのか 危うさに寄り添って：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD412R6VD4UTFL01NM.html</link>
+      <description>「買う側」の勧誘行為も規制対象とする見直し案が示された売春防止法。その方向で改正となれば、何が起きるのか。 東京・歌舞伎町で路上売春をする女性らを支援してきたNPO法人レスキュー・ハブ代表の坂本新さ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD412R6VD4UTFL01NM.html</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 +0000</pubDate>
     </item>
     <item>
       <title>被爆者の声は世界に届いている 広島から核禁会議を取材した記者の目：朝日新聞</title>
@@ -101,13 +101,6 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>政権交代しても止まらないイスラエルのガザ空爆 西岸では変化の兆し：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDL2SGTVDLUHBI00BM.html</link>
-      <description>イスラエルのアイゼンコット新政権が発足してから1週間余り、パレスチナ自治区ガザへの攻撃は収まる気配がない。ただ、強硬路線一辺倒だったネタニヤフ前政権にはなかったヨルダン川西岸での入植者の暴力の取り締…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL2SGTVDLUHBI00BM.html</guid>
-      <pubDate>Fri, 18 Dec 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>海外首脳のメイク代事情は マクロン氏は450万円、公費どこまで?：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDL0QF1VDLUHBI01BM.html</link>
       <description>高市早苗首相が、政治資金で「メイクアップ費用」として121万円を支払ったことが話題を呼んだ。海外首脳のメイク代は、どう負担されているのだろう。公費を使うなどして物議を醸した例を通じて、事情を探った。…</description>
@@ -129,17 +122,17 @@
       <pubDate>Sat, 19 Dec 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>「中学校から部活がなくなった」神戸 教員や生徒の日常どう変わった：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDK3RSHVDKUTIL02CM.html</link>
-      <description>12月の平日の放課後。神戸市立中学校で3年生の担任をしている30代の男性教諭は、生徒の進路相談を受けた後、2学期の成績を付けるため、記録の整理に取りかかっていた。 気づくと、時計の針は午後6時前に。…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK3RSHVDKUTIL02CM.html</guid>
-      <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>「人生は旅、死んでも旅」太陽の船、復元を率いる吉村作治さんの思い：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDH3Q4LVDHUHBI008M.html</link>
       <description>古代エジプトのクフ王のものとされる2隻の「太陽の船」のうち、2隻目の復元作業が最終段階となる船体の組み立てに入った。1987年に船の存在を確認し、日本側の統括者として復元を率いてきた東日本国際大学総…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH3Q4LVDHUHBI008M.html</guid>
+      <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>4600年前の「太陽の船」復元、最終段階へ 日本に託された難事業：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html</link>
+      <description>4600年の時を経て、古代エジプトの巨大な木造船が再び姿を現そうとしている。ギザの大ピラミッドを築いたクフ王のものとされる2隻の「太陽の船」のうち、先に復元された船に続くもう1隻だ。日本とエジプトに…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html</guid>
       <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
@@ -150,10 +143,10 @@
       <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>4600年前の「太陽の船」復元、最終段階へ 日本に託された難事業：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html</link>
-      <description>4600年の時を経て、古代エジプトの巨大な木造船が再び姿を現そうとしている。ギザの大ピラミッドを築いたクフ王のものとされる2隻の「太陽の船」のうち、先に復元された船に続くもう1隻だ。日本とエジプトに…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html</guid>
+      <title>「中学校から部活がなくなった」神戸 教員や生徒の日常どう変わった：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDK3RSHVDKUTIL02CM.html</link>
+      <description>12月の平日の放課後。神戸市立中学校で3年生の担任をしている30代の男性教諭は、生徒の進路相談を受けた後、2学期の成績を付けるため、記録の整理に取りかかっていた。 気づくと、時計の針は午後6時前に。…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK3RSHVDKUTIL02CM.html</guid>
       <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
@@ -185,17 +178,17 @@
       <pubDate>Sun, 20 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>学校給食の料理、指で味見を繰り返す 不適切な衛生管理に行政指導：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDC1TTCVDCUHNB00DM.html</link>
-      <description>群馬県大泉町の全小中学校の給食を作る「東毛給食センター」を運営する東毛福祉事業協同組合（同町古氷）に対し、衛生管理に問題があるとして町が行政指導をしていたことがわかった。使い捨て手袋をした指で味見し…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDC1TTCVDCUHNB00DM.html</guid>
-      <pubDate>Sun, 20 Dec 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>ポピュリズム政治がもたらす社会のリアル 南米アルゼンチンの教訓：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDL0R3SVDLUPQJ00LM.html</link>
       <description>いまや世界を席巻するポピュリズム政治だが、トランプ米大統領登場以前は中南米での政治の代名詞で、その中でもアルゼンチンは代表格だ。ポピュリズムで社会はどうなるのか。アルゼンチン出身の日系2世、アルベル…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL0R3SVDLUPQJ00LM.html</guid>
+      <pubDate>Sun, 20 Dec 2026 22:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>学校給食の料理、指で味見を繰り返す 不適切な衛生管理に行政指導：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDC1TTCVDCUHNB00DM.html</link>
+      <description>群馬県大泉町の全小中学校の給食を作る「東毛給食センター」を運営する東毛福祉事業協同組合（同町古氷）に対し、衛生管理に問題があるとして町が行政指導をしていたことがわかった。使い捨て手袋をした指で味見し…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDC1TTCVDCUHNB00DM.html</guid>
       <pubDate>Sun, 20 Dec 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
@@ -262,18 +255,18 @@
       <pubDate>Mon, 21 Dec 2026 13:04:09 +0000</pubDate>
     </item>
     <item>
+      <title>｢小さなうそはつかない｣ 竹下景子さんが語る｢北の国から｣の真実：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDB351VVDBUPQJ006M.html</link>
+      <description>9月に亡くなった脚本家・倉本聰さんの代表作「北の国から」。北海道・富良野を舞台に、黒板五郎と2人の子どもたちの人生を20年以上にわたって描いた。「国民的ドラマ」はなぜ人々の心をつかんだのか。私たちに…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDB351VVDBUPQJ006M.html</guid>
+      <pubDate>Mon, 21 Dec 2026 20:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>次の国連トップの年内選出を断念 安保理、異例の臨時職を設置へ：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDP5J0FVDPUHBI00YM.html</link>
       <description>国連安全保障理事会は21日、年末に任期を終えるグテーレス事務総長の後任を年内に選ぶことを正式に断念し、臨時の事務総長職を置くことを決めた。選出をめぐり強い権限を持つ常任理事国間の意見の隔たりが解消で…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDP5J0FVDPUHBI00YM.html</guid>
       <pubDate>Mon, 21 Dec 2026 20:58:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>小学校の授業で「踏み絵」、何が問題？ 体験型学習の落とし穴とは：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDN7SQLVDNPTIL00SM.html</link>
-      <description>小学校の授業で児童に「踏み絵」を踏ませていたことが、岡山市と新潟県上越市で相次いで明らかになった。両市の教育委員会はいずれも不適切な指導だったとしている。 歴史を体験して学ぶ授業の何が問題だったのか…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDN7SQLVDNPTIL00SM.html</guid>
-      <pubDate>Mon, 21 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
       <title>国連トップ不在をいとわぬ大国、弱体化「間違いない」 今後どうなる：朝日新聞</title>
@@ -288,13 +281,6 @@
       <description>北朝鮮の金正恩（キムジョンウン）総書記が朝鮮労働党の重要政策を決める会議で演説し、「自衛的な防衛力を世界最強の水準に引き上げることが最も重要だ」と述べ、核戦力の強化路線を堅持する姿勢を改めて強調した…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDP7S4SVDPUHBI008M.html</guid>
       <pubDate>Mon, 21 Dec 2026 23:35:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>【解説人語】私的「訓練」だけじゃない 情報収集が示す自衛隊の問題：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDP0Q8FVDPUEFT00TM.html</link>
-      <description>■本編動画は記事の末尾に 防衛省・自衛隊のあり方が揺らいでいます。 陸上自衛隊の隊員らが参加した私的な「訓練」で3等陸尉の20代男性が死亡した事件では、小泉進次郎防衛相に事件の実態が十分に伝わっていな…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDP0Q8FVDPUEFT00TM.html</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>1838年創業のオーストラリア老舗百貨店が破綻 Xマス商戦に影響：朝日新聞</title>
@@ -318,25 +304,11 @@
       <pubDate>Tue, 22 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>「2040年までに全テレビ番組同時配信｣ 総務省有識者会議が方針：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDQ054FVDQUCVL01BM.html</link>
-      <description>総務相の諮問機関「情報通信審議会」の放送政策委員会は12月22日、テレビ放送のあり方に関する報告書案の骨子をまとめた。小規模な中継局などの廃止を視野に入れ、遅くとも2040年までに原則全ての地上波の…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ054FVDQUCVL01BM.html</guid>
-      <pubDate>Tue, 22 Dec 2026 01:04:00 +0000</pubDate>
-    </item>
-    <item>
       <title>ホルムズ海峡の事態打開「日本の役割期待」 イラン次期駐日大使：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDL42Z8VDLUHBI01HM.html</link>
       <description>イランのモハンマドレザ・ナーゼリ次期駐日大使が15日、東京都内で朝日新聞のインタビューに応じた。ホルムズ海峡の支配をめぐる米軍とイラン側の応酬が激化していることを念頭に「日本がイランに対する海上封鎖…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL42Z8VDLUHBI01HM.html</guid>
       <pubDate>Tue, 22 Dec 2026 01:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>ハワイ視察中にゴルフした松尾氏と秋田氏が辞職願を提出 福岡県議会：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDQ0HJGVDQTIPE003M.html</link>
-      <description>福岡県議会の海外視察中にゴルフをするなどの不適切行為があった松尾統章県議と秋田章二県議が22日、辞職願を議長に提出した。自民党県議団で「5人衆」と呼ばれた重鎮のうち議員辞職に追い込まれたのは松尾氏が…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ0HJGVDQTIPE003M.html</guid>
-      <pubDate>Tue, 22 Dec 2026 01:53:00 +0000</pubDate>
     </item>
     <item>
       <title>戦争の記憶を継承していく難しさ 「この世界の片隅に」の呉を巡って：朝日新聞</title>
@@ -346,17 +318,17 @@
       <pubDate>Tue, 22 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>「温故知新」から「温故創新」へ 故・福田康夫元首相は再び揮毫した：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDL34T9VDLUSPT005M.html</link>
-      <description>■「時をよむ」論説委員室から 深圳APEC（アジア太平洋経済協力会議）で議長国の中国は、高市早苗首相を寒々と迎えた。その大国らしからぬ対応が、19年前の記憶を蘇（よみがえ）らせてくれた。 今年、90歳…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL34T9VDLUSPT005M.html</guid>
-      <pubDate>Tue, 22 Dec 2026 02:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>アメリカの原潜対応に翻弄される豪州 日本が向き合うべき課題とは：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDL46V3VDLUHBI01LM.html</link>
       <description>政府は18日、国家安全保障戦略など安全保障関連3文書を閣議決定した。原子力潜水艦の導入については「2027年度中を目途に結論を得る」とした。 原潜の導入をめぐっては、巨額の費用がかかるうえ、日本は核…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL46V3VDLUHBI01LM.html</guid>
+      <pubDate>Tue, 22 Dec 2026 02:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「温故知新」から「温故創新」へ 故・福田康夫元首相は再び揮毫した：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDL34T9VDLUSPT005M.html</link>
+      <description>■「時をよむ」論説委員室から 深圳APEC（アジア太平洋経済協力会議）で議長国の中国は、高市早苗首相を寒々と迎えた。その大国らしからぬ対応が、19年前の記憶を蘇（よみがえ）らせてくれた。 今年、90歳…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL34T9VDLUSPT005M.html</guid>
       <pubDate>Tue, 22 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
@@ -374,11 +346,53 @@
       <pubDate>Tue, 22 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>｢マイナポータル｣、不正アクセスで停止 引っ越しなど手続きできず：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDQ15VWVDQULFA007M.html</link>
+      <description>デジタル庁は22日、行政サービスのオンライン窓口である「マイナポータル」の関連システムに不正アクセスを受け、外部との通信を遮断したと発表した。引っ越しの際の転出入やパスポート申請といった手続きがオン…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ15VWVDQULFA007M.html</guid>
+      <pubDate>Tue, 22 Dec 2026 03:57:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>休場から復帰の渡辺明九段、藤井聡太棋王への挑戦決める 対局後は涙：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDQ2C94VDQUCVL012M.html</link>
+      <description>将棋の渡辺明九段（42）が22日、東京都渋谷区の将棋会館で指された第52期棋王戦挑戦者決定二番勝負（共同通信社主催）第2局で石井健太郎七段（34）に勝ち、藤井聡太棋王（24）=名人・竜王・王将・王位…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ2C94VDQUCVL012M.html</guid>
+      <pubDate>Tue, 22 Dec 2026 07:09:11 +0000</pubDate>
+    </item>
+    <item>
       <title>体験型の演劇で結末を選択 行方は参加者次第 物語の世界へ没入：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDD0RBJVDDTNLL00DM.html</link>
       <description>■現場へ！ イマーシブで変わる（２） イマーシブは、舞台と客席の境界を取り払う。 ここは、笑顔しか許されない世界だ。表情を24時間監視するシステム「GGG」が統治する。検閲室の女性「タチバナ」が、笑顔…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDD0RBJVDDTNLL00DM.html</guid>
       <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>イラクで車にドローン攻撃、4人死亡、米関与？ イランでも車爆発：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDQ2JHTVDQUHBI010M.html</link>
+      <description>イラク南部ディカール県で21日夜、ドローン（無人機）による攻撃で乗用車が炎上し、4人が死亡した。ロイター通信などが伝えた。イラクの親イラン武装組織カタイブ・ヒズボラの幹部を狙った可能性があり、死者に…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ2JHTVDQUHBI010M.html</guid>
+      <pubDate>Tue, 22 Dec 2026 08:35:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>小泉防衛相、自身は特別防衛監察の対象外 大臣の資質が問われる中：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDQ2TBJVDQUTFK00MM.html</link>
+      <description>陸上自衛隊の隊員らが参加した私的な「訓練」で、3等陸尉の20代男性が死亡した事件をめぐり、22日の参院外交防衛委員会で小泉進次郎防衛相の対応に批判が相次いだ。小泉氏は「全身に無数のアザ等」といった情…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ2TBJVDQUTFK00MM.html</guid>
+      <pubDate>Tue, 22 Dec 2026 08:50:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>日パラオ首脳会談、初のOSA供与 対中念頭、島嶼国と海洋安保協力：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDQ34HWVDQUTFK013M.html</link>
+      <description>高市早苗首相は22日、首相官邸でパラオのウィップス大統領と会談し、2027年に横浜で開かれる太平洋・島サミット（首脳会議）に向け、共同議長として連携を強化する共同声明を出した。 同志国に防衛装備品な…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ34HWVDQUTFK013M.html</guid>
+      <pubDate>Tue, 22 Dec 2026 10:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【そもそも解説】私的「訓練」、小泉氏が指示した特別防衛監察とは：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDQ3CCJVDQUTIL012M.html</link>
+      <description>陸上自衛隊の隊員らが参加した私的な「訓練」で3等陸尉の20代男性が死亡した事件では、小泉進次郎防衛相の指示で防衛省が特別防衛監察を進めている。過去には、日報隠蔽（いんぺい）問題などでも実施されている…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ3CCJVDQUTIL012M.html</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
