@@ -8,13 +8,13 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Tue, 22 Dec 2026 20:34:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:25:53 +0000</lastBuildDate>
     <item>
-      <title>「ふつう」になれない発達障害の私 イケてる友達、完コピしたのに：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASTB104DLTB1ULLI003M.html</link>
-      <description>■A-stories 「ふつう」になりたい ASD女性のカモフラージュ①【前編】 こだまちのさん（49）は小さいころから、ずっと母に怒られてきた。 「なんで『ふつう』にできないの?!」 その理由が発達…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASTB104DLTB1ULLI003M.html</guid>
-      <pubDate>Fri, 10 Oct 2025 02:00:00 +0000</pubDate>
+      <title>山を越え届けたスイカ 「おいしい」とほほえんだ姉の遺体を焼いた夜：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASV8414Y5V84PITB00WM.html</link>
+      <description>広島で育った南部敬之（たかし）さん（94）=大阪府枚方市=は原爆が投下されて以降、自分の誕生日を祝ったことがない。15歳だった姉の亡きがらをひとりで焼いた日だからだ。爆心地近くで被爆した姉は、奇跡的…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASV8414Y5V84PITB00WM.html</guid>
+      <pubDate>Thu, 06 Aug 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>【参加募集】新しい学習指導要領を授業にどう生かす？ 田村学さんと考える「深い学び」のつくり方 | 朝日新聞社 先生コネクト</title>
@@ -43,6 +43,13 @@
       <description>ドローンやAI（人工知能）を最大限に活用する「新しい戦い方」への対応や、長期化する戦闘に対処する「継戦能力」の強化に向けて、高市早苗首相が改定を1年前倒しした安全保障関連3文書が、12月18日に閣議…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD22CHRVD2UTFK015M.html</guid>
       <pubDate>Wed, 02 Dec 2026 22:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>大阪・関西万博の開催費、国負担分は1565億円 会計検査院が調査：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD42162VD4UTIL01RM.html</link>
+      <description>大阪・関西万博の開催費用を会計検査院が調べた結果、国負担分は2025年度末時点で約1565億円だったことが分かった。最大1774億円とした試算額は下回ったが、最終的には未了の解体工事分が増える。 一…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD42162VD4UTIL01RM.html</guid>
+      <pubDate>Fri, 04 Dec 2026 08:00:00 +0000</pubDate>
     </item>
     <item>
       <title>「俺が掘った金、買わないか？」記者が見たアマゾンの“水銀”の影：朝日新聞</title>
@@ -101,6 +108,13 @@
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>エクセル使えぬ編集者がAIにはまったら 全能感の果てのぐったり：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDB3CDWVDBULLI00TM.html</link>
+      <description>■Re:Ron連載「共有地よ！ 三島邦弘の思いつき見聞録」第10回■■みんなが「みんな」と言うとき要注意 AIを使わない最後の人類になる。 ものごころついた頃から私は、こうかたく誓っていた。・・・わけ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDB3CDWVDBULLI00TM.html</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>メダカ盗まれ続け朝4時から張り込み 位置情報で目星、現れた人物は：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDL235HVDLPIHB00LM.html</link>
       <description>メダカの世界は奥が深い。ファンが多く、珍しい品種は高値で取引される。たびたび盗難事件も起きる。 愛好家の一人、兵庫県尼崎市の男性会社員（49）はこの1年、被害に悩まされてきた。 男性が自宅でメダカを…</description>
@@ -108,24 +122,10 @@
       <pubDate>Fri, 18 Dec 2026 20:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>セクハラ裁判が変えた「社会通念」 私たちにも、できるんじゃない？：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDH1TQWVDHUCVL06QM.html</link>
-      <description>■Re:Ron連載「永遠の生徒 山内マリコ」第20回【エッセー編】最終回 晴野まゆみさんは、映画『ファーストボイス』の着想源となった日本初のセクシュアルハラスメント裁判の、原告その人である。1989（…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH1TQWVDHUCVL06QM.html</guid>
-      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>イランでつくるコシヒカリ かみしめた「友好の味」 特派員メモ：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDG31VJVDGUHBI00PM.html</link>
-      <description>■＠テヘラン 「お米を受け取りに来て下さい」。テヘランに赴任して初めての秋。うれしい知らせが届いた。 テヘラン日本人会がイラン人農家に生産を依頼したコシヒカリだ。国際協力機構（JICA）が1997～2…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDG31VJVDGUHBI00PM.html</guid>
-      <pubDate>Sat, 19 Dec 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>「人生は旅、死んでも旅」太陽の船、復元を率いる吉村作治さんの思い：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDH3Q4LVDHUHBI008M.html</link>
-      <description>古代エジプトのクフ王のものとされる2隻の「太陽の船」のうち、2隻目の復元作業が最終段階となる船体の組み立てに入った。1987年に船の存在を確認し、日本側の統括者として復元を率いてきた東日本国際大学総…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH3Q4LVDHUHBI008M.html</guid>
+      <title>4600年前の「太陽の船」復元、最終段階へ 日本に託された難事業：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html</link>
+      <description>4600年の時を経て、古代エジプトの巨大な木造船が再び姿を現そうとしている。ギザの大ピラミッドを築いたクフ王のものとされる2隻の「太陽の船」のうち、先に復元された船に続くもう1隻だ。日本とエジプトに…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html</guid>
       <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
@@ -136,18 +136,11 @@
       <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>4600年前の「太陽の船」復元、最終段階へ 日本に託された難事業：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html</link>
-      <description>4600年の時を経て、古代エジプトの巨大な木造船が再び姿を現そうとしている。ギザの大ピラミッドを築いたクフ王のものとされる2隻の「太陽の船」のうち、先に復元された船に続くもう1隻だ。日本とエジプトに…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH3FPCVDHUHBI009M.html</guid>
+      <title>「人生は旅、死んでも旅」太陽の船、復元を率いる吉村作治さんの思い：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDH3Q4LVDHUHBI008M.html</link>
+      <description>古代エジプトのクフ王のものとされる2隻の「太陽の船」のうち、2隻目の復元作業が最終段階となる船体の組み立てに入った。1987年に船の存在を確認し、日本側の統括者として復元を率いてきた東日本国際大学総…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH3Q4LVDHUHBI008M.html</guid>
       <pubDate>Sun, 20 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>セルビアの爆薬工場爆発、ロシアが関与か 米情報機関分析 NYT：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDN0FZRVDNUHBI001M.html</link>
-      <description>米紙ニューヨーク・タイムズ（NYT）は19日、セルビアの爆薬製造工場で12日に起きた爆発について、米情報機関がロシア軍参謀本部情報総局（GRU）が関与した破壊工作とみていると、米政府当局者らの話とし…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDN0FZRVDNUHBI001M.html</guid>
-      <pubDate>Sun, 20 Dec 2026 02:30:00 +0000</pubDate>
     </item>
     <item>
       <title>【社説】日本の国連加盟70年 秩序が揺らぐ時代に合意を築く外交を：朝日新聞</title>
@@ -178,11 +171,11 @@
       <pubDate>Sun, 20 Dec 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ウクライナ、クリミア橋を再攻撃 今回は鉄道部分「交通は完全遮断」：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDN7JQGVDNSFVU2JBM.html</link>
-      <description>ウクライナ軍参謀本部は20日、ロシア占領下のクリミア半島とロシア本土を結ぶクリミア橋の鉄道部分を攻撃したと発表した。道路部分は11月に破壊しており、「クリミアへの交通は完全に遮断されている」という。…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDN7JQGVDNSFVU2JBM.html</guid>
-      <pubDate>Sun, 20 Dec 2026 22:57:22 +0000</pubDate>
+      <title>ウォークマンから「鬼滅の刃」へ ソニーは巨大「IP帝国」に変貌：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDK0PWQVDKULFA02KM.html</link>
+      <description>■経済インサイド スヌーピーに「鬼滅の刃」、世界中に日本のアニメを届けるクランチロール、そして音楽ユニット「YOASOBI」まで。一見ばらばらに見えるこれらのビジネスを手がけるのが、ソニーグループだ。…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK0PWQVDKULFA02KM.html</guid>
+      <pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
       <title>1年に4回の首脳会談 「それでも米中には何の幻想もない」米識者：朝日新聞</title>
@@ -204,13 +197,6 @@
       <description>突然、蛇口から水が出なくなった――。インドネシアの離島にある集落で、住民たちが切実な水問題にさらされている。怒りの矛先が向けられたのは、近隣に建設された人工知能（AI）の大規模データセンターだった。…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL2VGZVDLUHBI00JM.html</guid>
       <pubDate>Mon, 21 Dec 2026 05:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>米国防総省、3文書改定に「補足声明」 防衛費増額を改めて重視姿勢：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDP1GTYVDPUHBI00WM.html</link>
-      <description>高市政権が18日に閣議決定した安全保障関連3文書の改定をめぐり、国防総省は19日、改めて防衛費増額を求める趣旨の「補足声明」を出した。前日の声明では「正しい方向への一歩」などと評価していた。 国防総…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDP1GTYVDPUHBI00WM.html</guid>
-      <pubDate>Mon, 21 Dec 2026 05:10:00 +0000</pubDate>
     </item>
     <item>
       <title>北朝鮮を望む展望台、「自走砲」探す人々 ますます遠のく南北関係：朝日新聞</title>
@@ -241,13 +227,6 @@
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>訪中の関西財界、副首相と会談 経済交流の一歩、パンダ貸与も求める：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDP41YYVDPPLFA00PM.html</link>
-      <description>関西財界の訪中団が21日、中国の何立峰（ホーリーフォン）副首相と北京市の人民大会堂で会談した。昨年11月の高市早苗首相による台湾有事をめぐる発言以来、日中関係が冷え込み、経済界の訪中団もほぼ途絶えて…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDP41YYVDPPLFA00PM.html</guid>
-      <pubDate>Mon, 21 Dec 2026 13:04:09 +0000</pubDate>
-    </item>
-    <item>
       <title>次の国連トップの年内選出を断念 安保理、異例の臨時職を設置へ：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDP5J0FVDPUHBI00YM.html</link>
       <description>国連安全保障理事会は21日、年末に任期を終えるグテーレス事務総長の後任を年内に選ぶことを正式に断念し、臨時の事務総長職を置くことを決めた。選出をめぐり強い権限を持つ常任理事国間の意見の隔たりが解消で…</description>
@@ -260,20 +239,6 @@
       <description>戦後秩序の象徴であり、193もの国が加わる国際機関のトップが「不在」となる異常事態が現実となる。米国のトランプ政権にみられるように、多国間協調を軽視し、自国の利益を優先する流れが超大国を中心に強まる…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDP73RRVDPUHBI004M.html</guid>
       <pubDate>Mon, 21 Dec 2026 21:46:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>金正恩氏「核戦力の強化堅持」、新型兵器の装備も表明 党中央委総会：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDP7S4SVDPUHBI008M.html</link>
-      <description>北朝鮮の金正恩（キムジョンウン）総書記が朝鮮労働党の重要政策を決める会議で演説し、「自衛的な防衛力を世界最強の水準に引き上げることが最も重要だ」と述べ、核戦力の強化路線を堅持する姿勢を改めて強調した…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDP7S4SVDPUHBI008M.html</guid>
-      <pubDate>Mon, 21 Dec 2026 23:35:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>1838年創業のオーストラリア老舗百貨店が破綻 Xマス商戦に影響：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDL1C59VDLUHBI020M.html</link>
-      <description>188年前に創業したオーストラリアの老舗百貨店「デービッド・ジョーンズ」（DJ）が11月、経営破綻（はたん）した。真夏のクリスマスを控えたオーストラリアの商戦への影響も指摘されている。 国内第2の都…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL1C59VDLUHBI020M.html</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>米議会、半導体の輸出規制強化の法案を可決 日本企業にも影響か：朝日新聞</title>
@@ -297,24 +262,10 @@
       <pubDate>Tue, 22 Dec 2026 01:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>アメリカの原潜対応に翻弄される豪州 日本が向き合うべき課題とは：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDL46V3VDLUHBI01LM.html</link>
-      <description>政府は18日、国家安全保障戦略など安全保障関連3文書を閣議決定した。原子力潜水艦の導入については「2027年度中を目途に結論を得る」とした。 原潜の導入をめぐっては、巨額の費用がかかるうえ、日本は核…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL46V3VDLUHBI01LM.html</guid>
-      <pubDate>Tue, 22 Dec 2026 02:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>「温故知新」から「温故創新」へ 故・福田康夫元首相は再び揮毫した：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDL34T9VDLUSPT005M.html</link>
       <description>■「時をよむ」論説委員室から 深圳APEC（アジア太平洋経済協力会議）で議長国の中国は、高市早苗首相を寒々と迎えた。その大国らしからぬ対応が、19年前の記憶を蘇（よみがえ）らせてくれた。 今年、90歳…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL34T9VDLUSPT005M.html</guid>
-      <pubDate>Tue, 22 Dec 2026 02:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>戦争の記憶を継承していく難しさ 「この世界の片隅に」の呉を巡って：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDL22ZGVDLUTQP001M.html</link>
-      <description>■記者コラム「多事奏論」編集委員・稲垣康介 戦艦大和がパワーワードだった。 6月、94歳になる親類の体験談に引き込まれた。戦時中、広島県呉市を訪ねたときの思い出話だ。海軍兵曹長の案内で岸壁に行くと沖に…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL22ZGVDLUTQP001M.html</guid>
       <pubDate>Tue, 22 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
@@ -367,18 +318,74 @@
       <pubDate>Tue, 22 Dec 2026 11:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>全テレビ番組のネット配信構想 揺れる地方局「ビジネスモデル崩壊」：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDQ3CXDVDQUQIP03BM.html</link>
-      <description>2040年までに原則すべての地上波テレビ番組をネットで配信する、という構想が波紋を広げている。12月22日、総務省の有識者会議「放送政策委員会」で、この構想を盛り込んだ報告書案の骨子がまとまったが、…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ3CXDVDQUQIP03BM.html</guid>
-      <pubDate>Tue, 22 Dec 2026 11:30:00 +0000</pubDate>
-    </item>
-    <item>
       <title>ICCの米制裁撤回を求める協議グループに11カ国、日本も参加決定：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDQ53DVVDQUHBI01XM.html</link>
       <description>トランプ米政権から制裁を受けている国際刑事裁判所（ICC、オランダ・ハーグ）について、米国に制裁撤回を求める協議グループへの日本の参加が決まった。日本はICCに最大の分担金を拠出する締約国。日米同盟…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ53DVVDQUHBI01XM.html</guid>
       <pubDate>Tue, 22 Dec 2026 15:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>ウクライナ国産弾道ミサイル「初めて100%の成果」 量産化進むか：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDQ651TVDQUHBI038M.html</link>
+      <description>ウクライナのゼレンスキー大統領は22日、国産の弾道ミサイルでロシアの軍事目標を攻撃したとSNSに投稿した。実戦使用は10月時点ですでに公表されていたが、「初めて100%の成果をあげた」という。 使わ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ651TVDQUHBI038M.html</guid>
+      <pubDate>Tue, 22 Dec 2026 20:34:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>戦争を起こす人間に本気で怒れ 抑留や弟の被爆死経た四國五郎の境地：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDQ3R7NVDQPPZB004M.html</link>
+      <description>■旧満州へ 抑留 弟の被爆死 原爆の悲惨さを描いた絵本「おこりじぞう」の挿絵で知られ、生涯にわたって絵画や詩などの表現活動を通じて反戦反核、平和を訴え続けた広島出身の四國五郎（1924～2014）の絵…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ3R7NVDQPPZB004M.html</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>関西財界の訪中団「次のステップにつながる」 民間外交に手応え：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDQ3WG0VDQPLFA004M.html</link>
+      <description>関西財界が派遣した訪中団が20日からの日程を終え、22日に帰国した。共同で訪中団の団長を務めた、関西経済連合会の松本正義会長（住友電気工業会長）と大阪商工会議所の鳥井信吾会頭（サントリーホールディン…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ3WG0VDQPLFA004M.html</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「ほぼ100点」買収提案、11日後の暗転 ジャパネット社長の誤算：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDL0DV2VDLULFA00GM.html</link>
+      <description>■経済インサイド 交渉が本格化して以降、経営トップ同士が会うのは初めてだった。 8月20日、曇り空ながら気温が30度を超えた東京都内。通信販売大手ジャパネットホールディングス（HD）社長の高田旭人は、…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL0DV2VDLULFA00GM.html</guid>
+      <pubDate>Tue, 22 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>満員電車に客を押し込む「押し屋」、インドで配置へ かつて日本にも：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDP4FH2VDPUHBI015M.html</link>
+      <description>インドの商都ムンバイの通勤電車に、満員の車内へ乗客を押し込む「押し屋」が採用されることになった。インド鉄道が約670人を配置する計画を承認した。日本の高度経済成長期にも通勤を支えた存在が、経済成長の…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDP4FH2VDPUHBI015M.html</guid>
+      <pubDate>Tue, 22 Dec 2026 22:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>初演300年、バッハの最高傑作 人の善悪リアルに 大阪国際フェス：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDM01CQVDMUCVL02ZM.html</link>
+      <description>バッハの最高傑作の一つ「マタイ受難曲」がドイツで初演されてから、来年4月11日で300年。記念すべき日に開幕する第65回大阪国際フェスティバル2027で、柴田真郁（まいく）が指揮する大阪交響楽団がこ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDM01CQVDMUCVL02ZM.html</guid>
+      <pubDate>Tue, 22 Dec 2026 22:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>北朝鮮、日本の安保3文書を批判 「列島全体を標的に」と警告：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDQ7JMYVDQUHBI00FM.html</link>
+      <description>北朝鮮外務省の報道官は21日、日本政府が閣議決定した「安全保障関連3文書」（安保3文書）を批判する見解を表明した。「『自衛』の範囲をはるかに超え、日本を名実ともに戦争国家へと変身させるものだ」と主張…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ7JMYVDQUHBI00FM.html</guid>
+      <pubDate>Tue, 22 Dec 2026 22:52:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>トランプ氏、イスラエル新首相と初の首脳会談 イラン情勢など議論：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDQ6X8VVDQUHBI002M.html</link>
+      <description>トランプ米大統領は22日、フロリダ州パームビーチの私邸「マール・ア・ラーゴ」でイスラエルのアイゼンコット首相と会談した。両氏による対面での首脳会談は初めて。今年2月に米イスラエルが共同で始め、依然と…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ6X8VVDQUHBI002M.html</guid>
+      <pubDate>Tue, 22 Dec 2026 23:17:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>トランプ政権の政策見直しで細る援助 しわ寄せ受けるロヒンギャ難民：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDP5FLNVDPUHBI01PM.html</link>
+      <description>バングラデシュに避難したミャンマーの少数派イスラム教徒ロヒンギャへの食料や医療の支援が不足し、約120万人の難民の暮らしに影響が出ている。国際司法裁判所（ICJ）はロヒンギャへのジェノサイド（集団殺…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDP5FLNVDPUHBI01PM.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
