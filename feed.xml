@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:29:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 16:32:46 +0000</lastBuildDate>
     <item>
       <title>発達障害のわが子 親亡き後「一人では生きていけない」をなくすには：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASS9T21QLS9TULLI009M.html</link>
@@ -45,6 +45,13 @@
       <pubDate>Fri, 11 Dec 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>「宅配所的なもの」に感じた絶望 なぜ働く誰もがつらくなるのか：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDB0D3HVDBULLI002M.html</link>
+      <description>働けど働けど、暮らしが楽にならない。誇りも、将来への希望も見いだせない。非正規雇用など不安定な働き方も増えています。27歳の小説家・坂本湾さんが、芥川賞候補にもなったデビュー作「BOXBOXBOXB…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDB0D3HVDBULLI002M.html</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>「日本が豊かだとは思ってない」 震災で転身も苦労は「笑いのネタ」：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVD32GTZVD3UHMC00WM.html</link>
       <description>■【GLOBE特集】ポレポレ めぐりあってアフリカ（5）＝全8回 東日本大震災で大きく進路を変えた人たちは少なくない。 京都大学大学院で文化人類学を研究していたが、アフリカのウガンダに渡航してビジネス…</description>
@@ -64,13 +71,6 @@
       <description>■【GLOBE特集】ポレポレ めぐりあってアフリカ（7）＝全8回 日本の大企業を辞め、やりがいと可能性を求めてアフリカに飛び出した女性がいる。 ウガンダの水問題の解決に向け、心の内は赤土のように燃えて…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVD32QV1VD3UHMC00TM.html</guid>
       <pubDate>Tue, 15 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>なぜ投資しないと不安なのか 働くだけじゃ暮らせない社会の正体：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDC0NTRVDCULLI005M.html</link>
-      <description>「年金なんてもらえない」「老後のお金は自分で準備しなければ」――。そんな焦りや不安が渦巻き、投資によって暮らしを設計する人が増えています。「まじめに働いていれば生きていける」なんて幻想かのように語ら…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDC0NTRVDCULLI005M.html</guid>
-      <pubDate>Tue, 15 Dec 2026 06:00:00 +0000</pubDate>
     </item>
     <item>
       <title>「頑張ったら幸せになれるとか、ウソ」 スラムで抱いたリスペクト：朝日新聞</title>
@@ -143,13 +143,6 @@
       <pubDate>Wed, 23 Dec 2026 06:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>出産した人へ現金給付2万円 帝王切開などで最大で10万円：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDR2FGMVDRUTFL00CM.html</link>
-      <description>出産の経済的な負担を軽くする新制度をめぐり、政府は23日、出産した人への現金給付を2万円とすることを決めた。帝王切開などの保険診療をともなう場合は額を上乗せし、最大で8万円を上乗せする。2028年2…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDR2FGMVDRUTFL00CM.html</guid>
-      <pubDate>Wed, 23 Dec 2026 08:15:00 +0000</pubDate>
-    </item>
-    <item>
       <title>定置網にマグロ200匹、その場で他の魚も放流 漁師「カオスだ」：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDR2W04VDRPLZU002M.html</link>
       <description>「カオスだ」 定置網漁を取り仕切る大謀（だいぼう、漁労長）が、吐き捨てるように言った。 朝日新聞が岩手県内の漁業者から入手した動画には、網の中でしぶきを上げて暴れ回るクロマグロの群れが映し出され、戸…</description>
@@ -183,13 +176,6 @@
       <description>国連総会（193カ国）は23日に会合を開き、キャサリン・ポラード事務次長を暫定の事務総長に任命した。年末で退任するグテーレス氏の次の事務総長が決まっておらず、当面の後任として国連の運営を担う。一方、…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDR6R5RVDRUHBI01GM.html</guid>
       <pubDate>Wed, 23 Dec 2026 20:38:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>迷走した戦後50年国会決議 安倍氏らの謝罪反対、村山談話への伏線：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDH6VX3VDHUTFK006M.html</link>
-      <description>戦後50年を迎えた1995年、日本政治は戦争責任にどう向き合うかで激しく揺れた。アジア諸国などとの外交への影響を危ぶむ外務省も関わった舞台裏が、今回公開された文書から見えてきた。 「戦後50周年を契…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDH6VX3VDHUTFK006M.html</guid>
-      <pubDate>Wed, 23 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
       <title>米中の関税合戦、来年7月まで「休戦」延長 トランプ氏「混乱回避」：朝日新聞</title>
@@ -241,13 +227,6 @@
       <pubDate>Thu, 24 Dec 2026 06:31:00 +0000</pubDate>
     </item>
     <item>
-      <title>早稲田「メルシー」閉店へ 2代目が引退、背中を押した言葉と出会い：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDS0QSHVDSOXIE02JM.html</link>
-      <description>早稲田の学生の胃袋を68年にわたり満たしてきたラーメン店「メルシー」（東京都新宿区）が26日、閉店する。2代目店主の小林一浩さん（65）は妻の言葉や新たな出会いに触れ、引退を決めた。 閉店が間近に迫…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDS0QSHVDSOXIE02JM.html</guid>
-      <pubDate>Thu, 24 Dec 2026 07:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>「スポーツでロシアに栄光は与えない」EU IOCと溝 The Athletic：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDR257MVDRKBGQ24KM.html</link>
       <description>ロシアの選手は、国旗を掲げて国際大会に出場できるのか。 欧州連合（EU）が、ロシアのスポーツ界に新たな制裁を打ち出した。EU域内で開かれる大会では、ロシアの国旗や国を象徴するものを掲げることが禁じら…</description>
@@ -290,17 +269,17 @@
       <pubDate>Thu, 24 Dec 2026 18:50:13 +0000</pubDate>
     </item>
     <item>
-      <title>茂木外相が1月訪米へ 安保3文書の改定受け、ルビオ国務長官と議論：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDS35P2VDSUTFK00PM.html</link>
-      <description>茂木敏充外相が2027年1月中旬にも訪米し、米国のルビオ国務長官と会談する方向で調整していることが、複数の日本政府関係者への取材でわかった。安全保障関連3文書の改定を説明し、日米同盟の強化に向けて議…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDS35P2VDSUTFK00PM.html</guid>
-      <pubDate>Thu, 24 Dec 2026 21:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>スーチー氏解放、中華料理店で第一報 「誰にも会わない、日本だけ」：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDL132HVDLUTFK00YM.html</link>
       <description>ミャンマーでクーデターが起き、国軍が全権を握って民主化指導者アウンサンスーチーを拘束してから6年近くになる。軍事政権による拘束を繰り返し受けてきたスーチーが初めて自宅軟禁から解放された1995年、日…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL132HVDLUTFK00YM.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>茂木外相が1月訪米へ 安保3文書の改定受け、ルビオ国務長官と議論：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDS35P2VDSUTFK00PM.html</link>
+      <description>茂木敏充外相が2027年1月中旬にも訪米し、米国のルビオ国務長官と会談する方向で調整していることが、複数の日本政府関係者への取材でわかった。安全保障関連3文書の改定を説明し、日米同盟の強化に向けて議…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDS35P2VDSUTFK00PM.html</guid>
       <pubDate>Thu, 24 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
@@ -309,6 +288,13 @@
       <description>ミャンマーの民主化指導者アウンサンスーチー氏が1995年、国軍による自宅軟禁から解放された。その動きをいち早くつかんだ日本は、国軍と民主派の双方にパイプを持ち、対話を通じた民主化を模索していた。それ…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL1F12VDLUTFK01HM.html</guid>
       <pubDate>Thu, 24 Dec 2026 21:01:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>「ムシャクシャしてやった」…のが寄付？クリスマス前、SNSで拡散：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDS13PSVDSDIFI00TM.html</link>
+      <description>「ムシャクシャしてやった」――。ドキッとする一言から始まる投稿が、SNSのスレッズで話題を呼んでいます。投稿者が「ムシャクシャしてやった」のは、児童養護施設への贈り物。この投稿がきっかけになり、クリス…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDS13PSVDSDIFI00TM.html</guid>
+      <pubDate>Thu, 24 Dec 2026 21:50:00 +0000</pubDate>
     </item>
     <item>
       <title>ロシアとウクライナが停戦、「双方とも順守」 互いに一部違反は主張：朝日新聞</title>
@@ -332,6 +318,13 @@
       <pubDate>Fri, 25 Dec 2026 02:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>会社員、Tかわ、ポリティカルパン……記者が語る今年のベストドラマ：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDL0V8CVDLUCVL00ZM.html</link>
+      <description>今年、どんなドラマに心動かされましたか? 放送が終わった作品でも、配信サービスを利用すれば楽しめる時代。年末年始、気になっていた作品を「イッキ見」しようと考えている方々もいらっしゃるかもしれません。…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDL0V8CVDLUCVL00ZM.html</guid>
+      <pubDate>Fri, 25 Dec 2026 02:30:00 +0000</pubDate>
+    </item>
+    <item>
       <title>どうしてこんなに多いの? イランのダム、空爆が照らした長年の謎：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDP324NVDPUHBI01TM.html</link>
       <description>環境保護の専門家たちは長年、イラン各地でダムや、パイプライン、トンネルなどの導水事業が大幅に増えていることを不思議に思ってきた。特に、必要な理由が明らかでない地域にも、こうした施設が次々と造られてい…</description>
@@ -339,17 +332,17 @@
       <pubDate>Fri, 25 Dec 2026 02:30:00 +0000</pubDate>
     </item>
     <item>
-      <title>Jリーグが緩めた不文律 「地域を主語」で進む「5千人以上」のハコ：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDJ0TV2VDJUTQP019M.html</link>
-      <description>サッカーのJリーグはネット上で「税リーグ」と揶揄（やゆ）されることがある。リーグが定める施設基準を満たすため、スタジアムの新設や改修に自治体が多額の公費を投じることがあるからだ。 J1のクラブライセ…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ0TV2VDJUTQP019M.html</guid>
-      <pubDate>Fri, 25 Dec 2026 03:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>人やモノ、街でつながる常磐線 記者と社会学者が沿線地域を歩いた：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDQ1HN8VDQUDCB00KM.html</link>
       <description>車窓から眺める景色の移ろいから、人や街、モノでつながる千葉・茨城の姿が見えてくる――。JR常磐線（田端～土浦）が開通して130年を迎えた。関西出身で常磐線になじみのない記者（23歳）が、都市社会学に…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ1HN8VDQUDCB00KM.html</guid>
+      <pubDate>Fri, 25 Dec 2026 03:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jリーグが緩めた不文律 「地域を主語」で進む「5千人以上」のハコ：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDJ0TV2VDJUTQP019M.html</link>
+      <description>サッカーのJリーグはネット上で「税リーグ」と揶揄（やゆ）されることがある。リーグが定める施設基準を満たすため、スタジアムの新設や改修に自治体が多額の公費を投じることがあるからだ。 J1のクラブライセ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDJ0TV2VDJUTQP019M.html</guid>
       <pubDate>Fri, 25 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
@@ -379,6 +372,20 @@
       <description>イスラエルのイツハク・ヘルツォグ大統領（66）は22日、エルサレムの公邸で朝日新聞の単独インタビューに応じた。パレスチナ自治区ガザのイスラム組織ハマスによる2023年10月の奇襲攻撃をきっかけに、中…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDS2JCCVDSUHBI026M.html</guid>
       <pubDate>Fri, 25 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【まとめてわかる】日産がトヨタと提携? ホンダとも協議、背景は：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDT2VZBVDTULFA014M.html</link>
+      <description>日産自動車が、エンジン分野でトヨタ自動車と提携する交渉を始めた。さらに、いちどは経営統合協議を打ち切ったホンダとも、出資の受け入れを選択肢として話し合う見通しだ。企業や陣営の枠組みを超えた動きが広が…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDT2VZBVDTULFA014M.html</guid>
+      <pubDate>Fri, 25 Dec 2026 10:30:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>アポロ8号、中国の核実験目撃か 1968年の地球写真、AIで発見：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDT32R7VDTUHBI014M.html</link>
+      <description>1968年、人類初の月周回飛行に成功した米国の宇宙船アポロ8号が帰還前に地球を撮影した写真の中に、中国の核実験とみられる光の点が写っていることが話題になっている。人工知能（AI）を使った発見で、米紙…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDT32R7VDTUHBI014M.html</guid>
+      <pubDate>Fri, 25 Dec 2026 10:30:00 +0000</pubDate>
     </item>
     <item>
       <title>トルコ、ロシア製ミサイルシステムを放棄へ 米戦闘機調達に向け調整：朝日新聞</title>
