@@ -8,7 +8,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja</language>
-    <lastBuildDate>Sun, 27 Dec 2026 04:39:34 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:33:07 +0000</lastBuildDate>
     <item>
       <title>【参加募集】新しい学習指導要領を授業にどう生かす？ 田村学さんと考える「深い学び」のつくり方 | 朝日新聞社 先生コネクト</title>
       <link>https://www.asahi.com/sensei-connect/articles/16978499</link>
@@ -36,13 +36,6 @@
       <description>働けど働けど、暮らしが楽にならない。誇りも、将来への希望も見いだせない。非正規雇用など不安定な働き方も増えています。27歳の小説家・坂本湾さんが、芥川賞候補にもなったデビュー作「BOXBOXBOXB…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDB0D3HVDBULLI002M.html</guid>
       <pubDate>Sat, 12 Dec 2026 01:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>「日本が豊かだとは思ってない」 震災で転身も苦労は「笑いのネタ」：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD32GTZVD3UHMC00WM.html</link>
-      <description>■【GLOBE特集】ポレポレ めぐりあってアフリカ（5）＝全8回 東日本大震災で大きく進路を変えた人たちは少なくない。 京都大学大学院で文化人類学を研究していたが、アフリカのウガンダに渡航してビジネス…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD32GTZVD3UHMC00WM.html</guid>
-      <pubDate>Sat, 12 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
       <title>レコード会社から服作りへ ケニアで見つけた「本当にやりたいこと」：朝日新聞</title>
@@ -234,17 +227,17 @@
       <pubDate>Fri, 25 Dec 2026 11:36:02 +0000</pubDate>
     </item>
     <item>
-      <title>高齢になると多い「大腸憩室」とは 出血や炎症のリスクとその対応は：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVD32QTSVD3UTFL013M.html</link>
-      <description>今まで経験したことがないほどの腹痛で「大腸憩室炎（けいしつえん）」と診断された。繰り返しおなかが痛み「SUDDの状態」と医師から言われたが、どうすればいいのか――。そんなお悩みが60代女性から、医療…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD32QTSVD3UTFL013M.html</guid>
-      <pubDate>Fri, 25 Dec 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>バフェット氏が割ったフォーチュンクッキー ｢富豪の徳｣は救いか：朝日新聞</title>
       <link>https://www.asahi.com/articles/ASVDQ2QVPVDQULFA01YM.html</link>
       <description>■記者コラム｢多事奏論｣ 編集委員・江渕崇 たいそうな財産のことを英語で「フォーチュン（fortune）」という。おみくじ入りのフォーチュンクッキー（AKB48が歌ったあれだ）で知られるように、この言…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ2QVPVDQULFA01YM.html</guid>
+      <pubDate>Fri, 25 Dec 2026 22:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>高齢になると多い「大腸憩室」とは 出血や炎症のリスクとその対応は：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVD32QTSVD3UTFL013M.html</link>
+      <description>今まで経験したことがないほどの腹痛で「大腸憩室炎（けいしつえん）」と診断された。繰り返しおなかが痛み「SUDDの状態」と医師から言われたが、どうすればいいのか――。そんなお悩みが60代女性から、医療…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVD32QTSVD3UTFL013M.html</guid>
       <pubDate>Fri, 25 Dec 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
@@ -295,13 +288,6 @@
       <description>みなさん、こんにちは。前回のニュースレターでは、キーウのウクライナ国立歌劇場が12月2日にロシアからのドローン攻撃を受けたことについてお伝えしました。 その後劇場は、一時休演に追い込まれていました。…</description>
       <guid isPermaLink="false">https://www.asahi.com/articles/ASVDQ3HCWVDQUHBI00NM.html</guid>
       <pubDate>Sat, 26 Dec 2026 04:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>早稲田「メルシー」閉店 最終日も長蛇の列 店主がメッセージカード：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDT3J1RVDTOXIE02TM.html</link>
-      <description>早稲田の学生の胃袋を68年にわたり満たしてきたラーメン店「メルシー」（東京都新宿区）が26日、閉店の日を迎えた。看板メニューの「ラーメン（600円）」は煮干しの風味がきいたしょうゆ味で、多くの人たち…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDT3J1RVDTOXIE02TM.html</guid>
-      <pubDate>Sat, 26 Dec 2026 04:27:41 +0000</pubDate>
     </item>
     <item>
       <title>毛沢東生誕133年を中国当局が警戒 突然の連行や横断幕の撤去も：朝日新聞</title>
@@ -360,10 +346,17 @@
       <pubDate>Sat, 26 Dec 2026 21:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>無防備すぎますそのパスワード 123456 password：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDS31XLVDSULZU008M.html</link>
-      <description>■連載コラム「日曜に想う」 本社コラムニスト・山中季広 〈弊社より漏洩（ろうえい）した情報にお客様の情報が含まれていました。メールアドレス、パスワード、電話番号、性別、生年月日です。心よりおわび申し上…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDS31XLVDSULZU008M.html</guid>
+      <title>「史上最低」と揶揄されたM-1決勝 ちゃんぴおんず躍進の意外性：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDS0PN7VDSDIFI00QM.html</link>
+      <description>史上最多、1万2663組のエントリーを集めた「M-1グランプリ2026」。決勝では例年のような大きな笑いが生まれにくく、会場の空気もなかなか温まらなかった。その背景には、何があったのか。今大会を振り返…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDS0PN7VDSDIFI00QM.html</guid>
+      <pubDate>Sat, 26 Dec 2026 21:50:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>子を産めないと去った元彼の不幸を願う女性 野沢直子さん「復讐は」：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDK24TSVDKUCVL02BM.html</link>
+      <description>■悩みのるつぼ 相談者（40代女性） 4年間付き合った彼に「子どもが産めない」という理由で別れを告げられました。 私は30代の時に子宮頸（けい）がんで子宮を摘出しました。そのことは彼にお付き合いが始ま…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDK24TSVDKUCVL02BM.html</guid>
       <pubDate>Sun, 27 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
@@ -374,11 +367,11 @@
       <pubDate>Sun, 27 Dec 2026 01:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>会食に年1200万円？ 政治資金の報告書、10時間めくって気付き：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDR4RNXVDRPITB00QM.html</link>
-      <description>政治資金パーティーの裏金問題や政治資金の私的利用――。記者になるまで、「政治とカネ」問題のニュースを見聞きしても、縁遠いものだと思っていた。 そんな考えを改めたのが、今年11月末に公表された政治資金…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDR4RNXVDRPITB00QM.html</guid>
-      <pubDate>Sun, 27 Dec 2026 01:00:00 +0000</pubDate>
+      <title>ヒップホップで子どもの未来照らす 常磐線育ちのラッパーMARGE：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDR10Z9VDRUDCB00DM.html</link>
+      <description>♪喧嘩（けんか）に原チャリ飛ばした Back in The Day 15、16、17あん時の仲間はオレの一生の宝 2026年11月、千葉県松戸市文化会館・森のホール21で開かれたストリートダンスのコ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDR10Z9VDRUDCB00DM.html</guid>
+      <pubDate>Sun, 27 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
       <title>戦争で解決、断じて許さず ロシアに拘束された道新・今井記者：朝日新聞</title>
@@ -395,11 +388,25 @@
       <pubDate>Sun, 27 Dec 2026 03:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>ヒップホップで子どもの未来照らす 常磐線育ちのラッパーMARGE：朝日新聞</title>
-      <link>https://www.asahi.com/articles/ASVDR10Z9VDRUDCB00DM.html</link>
-      <description>♪喧嘩（けんか）に原チャリ飛ばした Back in The Day 15、16、17あん時の仲間はオレの一生の宝 2026年11月、千葉県松戸市文化会館・森のホール21で開かれたストリートダンスのコ…</description>
-      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDR10Z9VDRUDCB00DM.html</guid>
-      <pubDate>Sun, 27 Dec 2026 03:00:00 +0000</pubDate>
+      <title>数学史に刻まれるAI革命 「世紀の難問」解決の先に何が見えるか：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDV45GLVDVUSPT005M.html</link>
+      <description>■論説委員コラム「序破急」 2026年は数学史に刻まれる年になるだろう。人工知能（AI）が長年の難問を次々に解き始めた。米科学誌サイエンスは今年最大の科学的成果に「数学におけるAI革命」を選んだ。素数…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDV45GLVDVUSPT005M.html</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>銭湯の常連客が書き置き「本日、彼女と…」 閉店前に見つけた店主は：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVCZ1DFDVCZULLI002M.html</link>
+      <description>東京都墨田区にある、大きな煙突が目印の「松の湯」。 年中無休の昔ながらの銭湯で、薪を使ってお湯を沸かしている。 ここを経営しているのが、平野善之さん（57）。 番台に立ったり、清掃をしたり、お湯を沸…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVCZ1DFDVCZULLI002M.html</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>【鷹の爪解説】その世界地図、不公平？ 見え方変わるイコールアース：朝日新聞</title>
+      <link>https://www.asahi.com/articles/ASVDT3RX8VDTEHIT003M.html</link>
+      <description>国連総会で9月、世界地図として広く使われている「メルカトル図法」ではなく「イコールアース図法」の地図を積極的に採用するよう求める決議案が賛成多数で採択されました。二つの図法にどんな違いがあるのでしょ…</description>
+      <guid isPermaLink="false">https://www.asahi.com/articles/ASVDT3RX8VDTEHIT003M.html</guid>
+      <pubDate>Sun, 27 Dec 2026 08:15:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
